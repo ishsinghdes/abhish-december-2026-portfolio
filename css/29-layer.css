@@ -1,0 +1,1 @@
+@media(max-width:420px){#meDashboard .meGrid{grid-template-columns:minmax(0,2.65fr) minmax(0,1fr)}#meDashboard .meScoreBody{gap:7px}#meDashboard .meScoreMetrics strong{font-size:18px}#meDashboard .meScoreMetrics small{font-size:9px}#meDashboard .meCapBody{gap:5px}#meDashboard .meLegend{font-size:9px}}

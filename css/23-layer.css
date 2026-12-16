@@ -1,0 +1,14 @@
+
+
+@media(min-width:800px){
+
+#detail .casePage .caseIntro{background:#000!important;color:#f5f5f5!important;border-color:transparent!important;box-shadow:none!important}
+#detail .caseIntro .caseTitle,#detail .caseIntro .caseTitle h1,#detail .caseIntro .caseTitle p,#detail .caseIntro .caseKicker{color:#f5f5f5!important}
+#detail .caseIntro .caseStats small{color:#eee!important}
+}
+#detail .casePage{background:#000!important}
+#detail .v43surface{color:var(--v43ink)!important}
+#detail .v43surface :is(h3,h4,h5,p,figcaption,figcaption span,.v32caption,summary,li){color:var(--v43ink)!important}
+#detail .v43surface :is(.metricTile,.v36metrics,.v32intro,.v30summary){color:#f5f5f5!important}
+#detail .v43surface :is(.metricTile,.v36metrics,.v32intro,.v30summary) :is(p,small,dt,summary){color:#f5f5f5!important}
+@media(min-width:800px){#detail .v36desktop .caseIntro{padding:0!important;border:0!important;align-self:flex-start!important;margin-top:46px!important}#detail .v36desktop .caseIntro .detailHero{margin-top:0!important}}

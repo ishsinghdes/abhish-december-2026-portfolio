@@ -1,0 +1,12 @@
+
+
+.homeDot,#menuHome .homeDot{background:#cf202c!important;box-shadow:none!important}
+#menuBtn svg{width:21px!important;height:21px!important;overflow:visible}#menuBtn svg path{stroke:#f5d744;stroke-width:3.2;stroke-linecap:round;fill:none}#closeMenu rect{fill:#f5d744!important}
+#intro #enter{width:min(59.5vw,378px,47.6svh)!important;overflow:visible!important;filter:drop-shadow(0 12px 20px #0009);transform-origin:center}
+#intro #enter:after{display:block!important;inset:0;opacity:1!important;background:linear-gradient(115deg,transparent 35%,#fff2cf00 43%,#fff2cf42 50%,#fff2cf00 57%,transparent 65%)!important;background-size:260% 100%!important;mix-blend-mode:screen;animation:stampSheen35 6.8s ease-in-out infinite;mask-image:var(--stamp-mask);mask-size:100% 100%;pointer-events:none}
+#intro #enter img{animation:stampFlutter35 6.8s ease-in-out infinite!important;transform-origin:center}
+@keyframes stampFlutter35{0%,72%,100%{transform:perspective(900px) rotateY(0deg) rotateZ(0deg)}78%{transform:perspective(900px) rotateY(-5deg) rotateZ(-.8deg)}85%{transform:perspective(900px) rotateY(4deg) rotateZ(.6deg)}93%{transform:perspective(900px) rotateY(-1deg)}}
+@keyframes stampSheen35{0%,69%{background-position:100% 0;opacity:0}75%{opacity:.85}90%{background-position:0% 0;opacity:.7}96%,100%{background-position:0% 0;opacity:0}}
+body.transitioning #intro #enter img,body.transitioning #intro #enter:after{animation:none!important}body.transitioning #intro #enter:after{opacity:0!important}
+.archiveGrid .archiveTile figcaption{background:#171717!important;border:1px solid #383838!important;color:#f4f4f4!important}.archiveGrid .archiveTile figcaption span{color:#bdbdbd!important}.archiveGrid figcaption a{background:#e7e7e7!important;color:#161616!important;border:0!important}.archiveGrid figcaption a:hover{background:#fff!important}
+@media(prefers-reduced-motion:reduce){#intro #enter img,#intro #enter:after{animation:none!important}#intro #enter:after{opacity:0!important}}

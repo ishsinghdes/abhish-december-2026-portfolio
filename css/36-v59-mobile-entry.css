@@ -1,0 +1,3 @@
+
+#intro #enter{touch-action:manipulation!important;pointer-events:auto!important;-webkit-tap-highlight-color:transparent}#intro #enter img{pointer-events:none!important}#intro .stampDock{pointer-events:auto!important}#intro .stampDock a,#intro .stampDock button{touch-action:manipulation!important} .liquidFlight{pointer-events:none!important}
+@media(max-width:799px){#intro{touch-action:none}#intro .stampDock{touch-action:manipulation}#intro #enter{cursor:pointer}}

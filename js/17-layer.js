@@ -1,0 +1,1 @@
+(()=>{const a=document.querySelector('#aboutDestination'),h=document.querySelector('#home header');a.addEventListener('scroll',()=>{if(!a.hidden)h.classList.toggle('scrolled',a.scrollTop>35)},{passive:true});document.querySelector('#aboutTab').addEventListener('click',()=>requestAnimationFrame(()=>{if(!a.hidden)h.classList.toggle('scrolled',a.scrollTop>35)}));})();

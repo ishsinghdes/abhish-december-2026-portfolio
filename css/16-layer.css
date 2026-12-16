@@ -1,0 +1,7 @@
+
+#intro .stampDock{left:50%!important;right:auto!important;width:max-content!important;max-width:calc(100vw - 24px);transform:translateX(-50%) scale(.8)!important;scale:none!important;translate:none!important;transform-origin:center!important;margin:0!important;justify-self:center!important}
+#menuBtn svg{width:14px!important;height:14px!important}#menuBtn svg path{stroke-width:2.6!important;stroke-linecap:round!important}
+body.v38arrival #dock,body.v38arrival .viewModes{visibility:hidden!important}
+body.v38dock #dock,body.v38dock .caseDock{visibility:hidden!important;pointer-events:none!important}
+.v38ghost{position:fixed!important;z-index:1000;display:flex;align-items:center;justify-content:center;gap:4px;padding:4px;background:#080808;border:1px solid #ffffff30;border-radius:999px;overflow:hidden;pointer-events:none;transform-origin:center bottom;box-shadow:0 5px 18px #0008;white-space:nowrap}
+.v38ghost svg{width:18px;height:18px;flex-shrink:0}.v38ghost button{min-width:0;overflow:hidden}.v38ghost canvas{display:none!important}

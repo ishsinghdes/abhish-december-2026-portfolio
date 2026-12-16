@@ -1,0 +1,12 @@
+
+#dock[data-destination="gallery"]{--dock-shell:#090909;--dock-idle:#f3d875;--dock-ink:#282820;--dock-active:#f6da46;--dock-active-ink:#292929}
+#dock[data-destination="me"]{--dock-shell:#090909;--dock-idle:#ef9b9e;--dock-ink:#f5e6e4;--dock-active:#c92332;--dock-active-ink:#fff0e8}
+
+.archiveGrid .archiveTile .archiveImage{position:relative!important;isolation:isolate;overflow:hidden!important}
+.archiveGrid .archiveTile .archiveImage::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;background:linear-gradient(118deg,transparent 24%,rgba(255,255,255,.04) 36%,rgba(255,255,255,.17) 49%,rgba(255,255,255,.04) 61%,transparent 74%);background-size:240% 100%;background-position:100% 0;opacity:0;transition:opacity .35s ease;mix-blend-mode:screen}
+.archiveGrid .archiveTile.galleryFocus .archiveImage::after,.archiveGrid .archiveTile:hover .archiveImage::after,.archiveGrid .archiveTile.touchLift .archiveImage::after,.archiveGrid .archiveTile:focus-within .archiveImage::after{opacity:.8;animation:v42Satin 3.8s ease-in-out infinite}
+.card.firstFocus .cardGlint,.card.lifted .cardGlint{background:radial-gradient(ellipse at var(--gx,50%) var(--gy,40%),#ffffff18,transparent 56%),linear-gradient(118deg,transparent 30%,#ffffff24 48%,transparent 65%);background-size:100% 100%,240% 100%;opacity:.65;animation:v42CardSatin 4.2s ease-in-out infinite}
+body.assembling .cardGlint{opacity:0!important;animation:none!important}
+@keyframes v42Satin{0%,20%{background-position:100% 0}52%,100%{background-position:0% 0}}
+@keyframes v42CardSatin{0%,20%{background-position:0 0,100% 0}52%,100%{background-position:0 0,0% 0}}
+@media(prefers-reduced-motion:reduce){.archiveGrid .archiveTile .archiveImage::after,.card .cardGlint{animation:none!important;background-position:50% 0}}

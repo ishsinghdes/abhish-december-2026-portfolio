@@ -1,0 +1,6 @@
+
+#meDashboard .meJourneyHeader{justify-content:flex-end;margin-bottom:0!important}#meDashboard .meJourneyHeader:not(:has(.meArrows)){display:none}
+#meDashboard .meCapability{justify-content:center;align-items:stretch;min-height:0}#meDashboard .meCapability .meCapBody{width:100%;margin:auto;justify-content:center;align-items:center}
+#meDashboard .meNative{gap:10px}#meDashboard .meNativeHead{display:grid;gap:5px}#meDashboard .meNativeHead span{font-size:12px;line-height:1.45}#meDashboard .meNativeBottom{align-items:center}#meDashboard .meNative .meChips{flex-wrap:wrap}#meDashboard .meNativeHead strong{font-size:19px}
+@media(min-width:800px){#meDashboard .meJourneyHeader{display:none}#meDashboard .meCapBody{grid-template-columns:minmax(0,1fr) minmax(80px,125px) minmax(0,1fr);gap:10px}#meDashboard .meLegend div{max-width:100%;white-space:normal}#meDashboard .meNativeHead{display:flex;align-items:baseline;gap:10px}}
+@media(prefers-reduced-motion:reduce){#meDashboard.meAnimate .meSegment i{animation:none}}

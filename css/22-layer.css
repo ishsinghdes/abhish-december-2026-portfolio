@@ -1,0 +1,10 @@
+
+
+body.mode-switching .slot{transition:none!important}
+body.mode-switching .viewModes{opacity:1!important;pointer-events:auto!important;transform:none!important}
+#home.me-view .viewModes,body.case-open .viewModes{display:none!important}
+.viewModes{box-sizing:border-box!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;width:40px!important;height:56px!important;padding:3px!important;gap:2px!important;overflow:hidden!important;transform:none!important;transition:opacity .2s!important;z-index:43!important}
+.viewModes button{display:grid!important;place-items:center!important;flex:0 0 23px!important;width:32px!important;height:23px!important;padding:0!important;border-radius:8px!important;transform:none!important;box-shadow:none!important;color:#8e8e8e!important}
+.viewModes button[aria-pressed=true]{background:#303030!important;color:#fff!important}
+.viewModes svg{display:block!important;width:16px!important;height:16px!important;pointer-events:none!important;fill:none!important}
+@media(max-width:380px){.viewModes{width:32px!important;right:5px!important}.viewModes button{width:26px!important}}

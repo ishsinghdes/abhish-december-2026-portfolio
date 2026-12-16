@@ -1,0 +1,14 @@
+
+#meDashboard .meYears{font-size:14px!important}#meDashboard .meYears small{font-size:11px!important}
+#meDashboard .meHero{overflow:visible;perspective:1000px;box-shadow:none;border-radius:12px;touch-action:pan-y;cursor:pointer;outline-offset:6px}
+#meDashboard .meHeroTilt{width:100%;height:100%;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(var(--lift,0px));transition:transform .23s cubic-bezier(.2,.75,.3,1);position:relative}
+#meDashboard .meHeroFlip{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.22,.75,.25,1)}
+#meDashboard .meHero.is-flipped .meHeroFlip{transform:rotateY(180deg)}
+#meDashboard .meHeroFace{position:absolute;inset:0;border-radius:12px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 3px 0 #6856a9,0 12px 28px #000b;border:1px solid #ffffff30;background:#a994ed}
+#meDashboard .meHeroFace img{width:100%;height:100%;object-fit:contain;pointer-events:none}
+#meDashboard .meHeroFace:after{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at var(--mx,50%) var(--my,50%),#fff5,transparent 55%);opacity:var(--glow,0);transition:opacity .3s}
+#meDashboard .meHeroFront:before{content:'';position:absolute;inset:-30%;background:linear-gradient(110deg,transparent 38%,#fff3 49%,transparent 60%);transform:translateX(-110%);animation:meHeroShine 9s 2s infinite;z-index:1;pointer-events:none}
+@keyframes meHeroShine{0%,68%{transform:translateX(-110%)}85%,100%{transform:translateX(110%)}}
+#meDashboard .meHeroBack{transform:rotateY(180deg);display:grid;place-items:center;background:linear-gradient(145deg,#b8a6fa,#9980e9);box-shadow:0 3px 0 #6551ab,0 12px 28px #000b,inset 0 0 0 2px #ffffff18}
+#meDashboard .meHeroMail{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;color:#161616;background:#cbff00;text-decoration:none;box-shadow:0 4px 10px #0003;transition:transform .2s;z-index:2}#meDashboard .meHeroMail:hover,#meDashboard .meHeroMail:focus-visible{transform:scale(1.1)}#meDashboard .meHeroMail svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+@media(prefers-reduced-motion:reduce){#meDashboard .meHeroTilt,#meDashboard .meHeroFlip{transition:none;transform:none}#meDashboard .meHero.is-flipped .meHeroFlip{transform:rotateY(180deg)}#meDashboard .meHeroFront:before{animation:none}}
