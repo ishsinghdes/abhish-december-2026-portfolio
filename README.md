@@ -1,6 +1,6 @@
 # Ish Singh — Selected Works
 
-Static portfolio, V0.68. No build step or dependencies.
+Static portfolio, V0.74. No build step or dependencies.
 
 ## Local preview
 
@@ -34,3 +34,12 @@ Fresh Money.me HD captures were not included; existing full-resolution embedded 
 - Stamp is tactile, not a navigation trigger; select the black backdrop or Me to enter.
 - Intrinsic-size image placeholders and loading shimmer.
 - Brief black refresh beat before card re-entry.
+
+
+V0.70: two-sided interactive landing stamp, pointer-following sheen and Portfolio CTA.
+
+## V0.71
+Me metrics, selectable design categories, methodology, AI workflow and Spotify-inspired music card. V0.70 remains preserved separately. Spotify direct artist URL not verified: search link used. User-supplied metrics require confirmation; no proficiency percentages assigned.
+
+## V0.74
+Includes V0.72–V0.73 Me refinements, seamless music-card edges and Money.me in the AI workflow. All original production media retained.

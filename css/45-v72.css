@@ -1,0 +1,16 @@
+
+/* v72: scoped editorial refinements */
+#meDashboard .meNative .v65glow{transform:translate3d(-156px,-160px,0)!important;will-change:auto!important}
+#meDashboard .v71workflow{gap:0;padding:15px 0 12px;scroll-snap-type:x proximity;scrollbar-width:thin}
+
+
+
+
+
+#meDashboard .v71context{display:flex;align-items:flex-start;flex-wrap:wrap;gap:8px}#meDashboard .v71context>span:nth-child(2){flex:1;min-width:0}#meDashboard .v72info{flex:none;display:grid;place-items:center;border:1px solid #999;border-radius:50%;width:17px;height:17px;font-family:serif;font-weight:bold;color:#ccc}
+#meDashboard .v72metricLinks{flex-basis:100%;display:flex;gap:7px;padding-left:25px}#meDashboard .v72metricLinks button,#meDashboard .v71related button{border:1px solid #ffffff20;background:#ffffff0a;color:inherit;border-radius:99px;padding:6px 10px;text-decoration:none;font:inherit;font-size:11px;cursor:pointer}#meDashboard .v72metricLinks button:hover,#meDashboard .v71related button:hover{background:#ffffff25}
+#meDashboard .v71music{color:#fff!important}
+#meDashboard .v71musicStats>div{background:#0d091d40}#meDashboard .v71artist small{color:#fff!important}
+#intro .stampDock a{display:flex!important;align-items:center;justify-content:center;gap:6px;padding:0 16px!important;min-width:64px!important;width:auto!important}#intro .stampDock a svg{width:15px;height:15px;flex:none}#intro .stampDock button{padding-inline:25px!important}
+#menu #menuLinks{width:calc(100% - 2 * var(--pad))!important;max-width:780px!important;margin-inline:auto!important;box-sizing:border-box} 
+@media(max-width:799px){#menu #menuLinks{width:calc(100% - 2 * clamp(12px,3.5vw,24px))!important}#menu #menuLinks summary:after{margin-right:0}}

@@ -5,11 +5,6 @@
     "sha256": "abd08e3b7b1af5f876b5f224d81c8180e9a3c668ad615ce5016c70187911bcfb"
   },
   {
-    "file": "assets/portfolio-stamp.webp",
-    "bytes": 83830,
-    "sha256": "0d8180a4d49ce33e4c190b33facfc48980063dfdba54caf725c228ce09095473"
-  },
-  {
     "file": "assets/geodesic-dome-settlement-phased-habitat-design.webp",
     "bytes": 193528,
     "sha256": "c6a2f4d88766eacf3908c12f1f71812998fd6b8a3aea9e0eadd99a4aef4b29d6"
@@ -673,5 +668,20 @@
     "file": "assets/media-135.webp",
     "bytes": 20368,
     "sha256": "8bf19dbd929f06d5dd4a342ef7d7ec3dda3a6dae7af01b0c71d2be0738125fb3"
+  },
+  {
+    "file": "assets/portfolio-stamp.webp",
+    "bytes": 581430,
+    "sha256": "28bf6661eda5ffb1e47a30706ac62c8792273c4437baeb4f4cf95f84d944ea31"
+  },
+  {
+    "file": "assets/portfolio-stamp-reverse.webp",
+    "bytes": 862220,
+    "sha256": "49df7c0d8ba433a350af2fb805be279dbf3101775c8bed9e096c8369411c7537"
+  },
+  {
+    "file": "assets/spotify-portrait.webp",
+    "bytes": 25790,
+    "sha256": "238f4b5b15ce7be3a23aef6ba8a1afa5e840ea504b843319614f128195014a2e"
   }
 ]

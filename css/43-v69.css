@@ -1,9 +1,19 @@
 /* v69: tactile stamp, reserved media and a brief black refresh beat */
-#intro #enter{touch-action:none!important;cursor:grab!important;user-select:none;-webkit-user-select:none}
-#intro #enter.v69Playing{transform:perspective(900px) translate3d(var(--stamp-x,0px),var(--stamp-y,0px),0) rotateX(var(--stamp-rx,0deg)) rotateY(var(--stamp-ry,0deg)) scale(var(--stamp-scale,1))!important;transition:transform .36s cubic-bezier(.2,.9,.25,1.2)!important}
-#intro #enter.v69Dragging{cursor:grabbing!important;transition:transform .075s linear!important}
-#intro #enter.v69Playing img{animation:none!important}
-#intro #enter:focus-visible{outline:2px solid #ddd;outline-offset:8px}
+/* Two-sided tactile stamp: stable hit surface, separate tilt and flip transforms. */
+#intro #enter{overflow:visible!important;isolation:auto!important;transform-style:flat!important;perspective:1100px!important;touch-action:none!important;cursor:grab!important;transform:none!important;aspect-ratio:549/740;display:block;position:relative;background:transparent}
+#intro #enter:before,#intro #enter:after{display:none!important}
+#intro #enter .stampTilt,#intro #enter .stampTurn{position:absolute;inset:0;display:block;transform-style:preserve-3d;pointer-events:none;will-change:transform}
+#intro #enter .stampTilt{transform:translate3d(var(--sx,0px),var(--sy,0px),0) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--ss,1))}
+#intro #enter .stampTurn{transform:rotateY(var(--flip,0deg));transition:transform .78s cubic-bezier(.22,.76,.18,1)}
+#intro #enter .stampFace{position:absolute;inset:0;display:grid;place-items:center;backface-visibility:hidden;-webkit-backface-visibility:hidden;transform:translateZ(.15px);pointer-events:none}
+#intro #enter .stampReverse{transform:rotateY(180deg) translateZ(.15px)}
+#intro #enter .stampFace img{width:100%!important;height:100%!important;object-fit:fill;display:block;animation:none!important;transform:none!important;filter:none!important;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+#intro #enter .stampGlint{position:absolute;inset:0;pointer-events:none;opacity:var(--light,0);background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),#fff5d68c 0%,#fff2ce32 13%,#ffe4ab12 28%,transparent 52%);mix-blend-mode:screen;mask-image:var(--face-mask);mask-size:100% 100%;mask-repeat:no-repeat;-webkit-mask-image:var(--face-mask);-webkit-mask-size:100% 100%}
+#intro #enter:active{cursor:grabbing!important}
+#intro .stampDock a{background:#ffffff0b!important;color:#ead3b6!important;opacity:1!important}
+#intro .stampDock button{background:#ad252b!important;color:#f4d5b5!important;opacity:1!important;display:flex!important;align-items:center;justify-content:center;gap:8px}
+#intro .stampDock button svg{width:15px;height:15px;flex:none;pointer-events:none}
+@media(prefers-reduced-motion:reduce){#intro #enter .stampTurn{transition:none!important}}
 .v69RefreshBeat{position:fixed;inset:0;background:#000;z-index:199;pointer-events:auto}
 img.v69Loading,.card:has(>img.v69Loading){background-color:#171717!important;background-image:linear-gradient(105deg,#171717 20%,#242424 45%,#303030 50%,#242424 55%,#171717 80%)!important;background-size:220% 100%!important;animation:v69Shimmer 1.6s linear infinite!important}
 @keyframes v69Shimmer{from{background-position:120% 0}to{background-position:-120% 0}}
