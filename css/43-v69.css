@@ -1,0 +1,12 @@
+/* v69: tactile stamp, reserved media and a brief black refresh beat */
+#intro #enter{touch-action:none!important;cursor:grab!important;user-select:none;-webkit-user-select:none}
+#intro #enter.v69Playing{transform:perspective(900px) translate3d(var(--stamp-x,0px),var(--stamp-y,0px),0) rotateX(var(--stamp-rx,0deg)) rotateY(var(--stamp-ry,0deg)) scale(var(--stamp-scale,1))!important;transition:transform .36s cubic-bezier(.2,.9,.25,1.2)!important}
+#intro #enter.v69Dragging{cursor:grabbing!important;transition:transform .075s linear!important}
+#intro #enter.v69Playing img{animation:none!important}
+#intro #enter:focus-visible{outline:2px solid #ddd;outline-offset:8px}
+.v69RefreshBeat{position:fixed;inset:0;background:#000;z-index:199;pointer-events:auto}
+img.v69Loading,.card:has(>img.v69Loading){background-color:#171717!important;background-image:linear-gradient(105deg,#171717 20%,#242424 45%,#303030 50%,#242424 55%,#171717 80%)!important;background-size:220% 100%!important;animation:v69Shimmer 1.6s linear infinite!important}
+@keyframes v69Shimmer{from{background-position:120% 0}to{background-position:-120% 0}}
+img.v69Loaded:not(.cardArt):not(#intro img){animation:v69MediaIn .26s ease-out both}
+@keyframes v69MediaIn{from{opacity:.55}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){#intro #enter.v69Playing{transition:none!important}img.v69Loading,.card:has(>img.v69Loading),img.v69Loaded{animation:none!important}}

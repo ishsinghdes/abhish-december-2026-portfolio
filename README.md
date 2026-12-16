@@ -29,3 +29,8 @@ Do not arbitrarily reorder the CSS or JavaScript layers: later layers intentiona
 - Review the public CV and contact information before deploying.
 
 Fresh Money.me HD captures were not included; existing full-resolution embedded assets are preserved.
+
+### V0.69
+- Stamp is tactile, not a navigation trigger; select the black backdrop or Me to enter.
+- Intrinsic-size image placeholders and loading shimmer.
+- Brief black refresh beat before card re-entry.
