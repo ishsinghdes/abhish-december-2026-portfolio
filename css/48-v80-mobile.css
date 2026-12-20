@@ -1,0 +1,21 @@
+/* V80 — shared, activity-revealed case-study scrubber. */
+#detail .v80-scrub{display:none}
+@media(max-width:799px){
+ #detail[data-v41project] .v80-scrub{
+   position:fixed;z-index:76;top:max(70px,env(safe-area-inset-top));bottom:100px;
+   right:0;width:32px;display:block;touch-action:none;cursor:ns-resize;
+   transform:translateX(calc(100% + 8px));opacity:0;pointer-events:none;
+   transition:transform .25s cubic-bezier(.22,.85,.25,1),opacity .2s;
+   outline-offset:-3px;
+ }
+ #detail .v80-scrub.eligible:is(.awake,:focus-visible){
+   transform:translateX(0);opacity:1;pointer-events:auto;
+ }
+ #detail .v80-scrub-track{display:block;position:absolute;right:12px;top:4px;bottom:4px;width:3px;background:#ffffff35;border-radius:99px;pointer-events:none}
+ #detail .v80-scrub-track i{display:block;width:100%;height:var(--read,5%);background:var(--case-accent,#d8fa32);border-radius:99px}
+ #detail .v80-scrub-track b{position:absolute;top:var(--read,5%);left:50%;width:13px;height:13px;background:var(--case-accent,#d8fa32);border:0;box-sizing:border-box;border-radius:50%;transform:translate(-50%,-50%);transition:width .16s,height .16s}
+ #detail .v80-scrub.dragging .v80-scrub-track b{width:24px;height:24px}
+ #detail[data-v41project="arena"] .v80-scrub-track{--case-accent:#ffed39}
+ #detail[data-v41project="nexa"] .v80-scrub-track{--case-accent:#d8fa32}
+}
+@media(prefers-reduced-motion:reduce){#detail .v80-scrub,#detail .v80-scrub-track b{transition:none!important}}

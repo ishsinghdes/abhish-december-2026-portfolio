@@ -1,7 +1,14 @@
+
+
 @media(min-width:800px){
- #detail .v36desktop .v46paper{background:#e5e5e5!important;color:#141414!important;border-color:#ddd!important}
- #detail .v36desktop .v46paper :is(p,h3,h4,figcaption){color:#141414!important}
- #detail .v46tags{display:grid;gap:8px}#detail .v46tags>div{display:flex;flex-wrap:wrap;gap:5px}#detail .v46tags span{background:#101010;color:#fff;border-radius:99px;padding:6px 10px;font-size:12px}#detail .v46tags h4{font-size:13px!important}
- #detail .v36desktop .v46mrCopy{gap:8px;width:clamp(280px,29vw,410px)}#detail .v46mrText{background:#0c0c0c;color:white;padding:12px;border-radius:8px;display:grid;gap:6px}#detail .v46mrText :is(h4,p){color:white!important}
- #detail .v36desktop .v46mrArt{width:clamp(400px,53vw,820px)}#detail .v46mrRail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;touch-action:pan-x;scrollbar-width:thin;padding-bottom:8px}#detail .v46mrRail figure{flex:0 0 86%;scroll-snap-align:start}#detail .v46mrRail img{height:clamp(180px,37vh,370px)!important;object-fit:contain}
- }
+
+#detail .casePage .caseIntro{background:#000!important;color:#f5f5f5!important;border-color:transparent!important;box-shadow:none!important}
+#detail .caseIntro .caseTitle,#detail .caseIntro .caseTitle h1,#detail .caseIntro .caseTitle p,#detail .caseIntro .caseKicker{color:#f5f5f5!important}
+#detail .caseIntro .caseStats small{color:#eee!important}
+}
+#detail .casePage{background:#000!important}
+#detail .v43surface{color:var(--v43ink)!important}
+#detail .v43surface :is(h3,h4,h5,p,figcaption,figcaption span,.v32caption,summary,li){color:var(--v43ink)!important}
+#detail .v43surface :is(.metricTile,.v36metrics,.v32intro,.v30summary){color:#f5f5f5!important}
+#detail .v43surface :is(.metricTile,.v36metrics,.v32intro,.v30summary) :is(p,small,dt,summary){color:#f5f5f5!important}
+@media(min-width:800px){#detail .v36desktop .caseIntro{padding:0!important;border:0!important;align-self:flex-start!important;margin-top:46px!important}#detail .v36desktop .caseIntro .detailHero{margin-top:0!important}}

@@ -1,0 +1,37 @@
+
+#intro #enter{aspect-ratio:3/4!important}
+#intro #enter .stampFace:not(.stampReverse) .stampGlint{clip-path:inset(3.7% 5% 2.5%);opacity:calc(var(--light,0)*.66)!important}
+#intro .v100-eye{position:absolute;width:5.1%;height:3%;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;opacity:calc(var(--light,0)*.87);mix-blend-mode:screen;background:radial-gradient(ellipse at var(--gx,50%) var(--gy,50%),#fffbc8 0%,#ffe98eaa 15%,#ffbd4c55 30%,transparent 68%);filter:drop-shadow(0 0 7px #ffc54890);z-index:3}
+#intro .v100-eye::after{content:'';position:absolute;width:13%;aspect-ratio:1;top:calc(25% + var(--gy,50%)*.18);left:calc(25% + var(--gx,50%)*.45);border-radius:50%;background:#fffbd5;box-shadow:0 0 4px #fff4b0,0 0 8px #ffce57;opacity:var(--light,0)}
+#intro .v100-eye.left{left:40.45%;top:49.95%}
+#intro .v100-eye.right{left:61.5%;top:49.95%}
+#detail .v98-research-close{position:absolute!important;top:0!important;right:0!important;bottom:auto!important;left:auto!important;margin:0!important;width:28px!important;height:28px!important;z-index:3;color:#d8fa32!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;outline-offset:2px}
+#detail .v98-research-body>h3{padding-right:33px!important}
+#detail .v98-research-close svg{width:14px!important;height:14px!important}
+#detail .nx77-research-group>.nx75-panel:has(.v98-research-close:not([hidden])){position:relative}
+@media(max-width:799px){
+ #detail .nx77-research-group .nx75-panel+.nx75-panel .v98-research-close{top:15px!important}
+ #detail .nx75-stage.v100-pending>:not(.nx75-dot){opacity:0!important;visibility:hidden!important;pointer-events:none!important}
+ #detail .nx75-stage.v100-revealed>:not(.nx75-dot){animation:v100ResearchReveal .55s cubic-bezier(.2,.65,.3,1) both}
+ #detail .nx75-stage.v100-revealed>h4{animation-delay:0ms}
+ #detail .nx75-stage.v100-revealed>b{animation-delay:70ms}
+ #detail .nx75-stage.v100-revealed>p{animation-delay:110ms}
+ #detail .nx75-stage.v100-revealed>figure,#detail .nx75-stage.v100-revealed>.nx75-cluster{animation-delay:150ms}
+}
+@keyframes v100ResearchReveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#detail .v100-audit-summary{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;margin:auto 0;min-height:250px;padding:16px 0 14px}
+#detail .v100-audit-pie{width:clamp(132px,19vw,216px);aspect-ratio:1;border-radius:50%;background:var(--pie);box-shadow:0 0 0 1px #ffffff12}
+#detail .v100-audit-total{font-size:16px;color:#bcbec8;line-height:1.3;text-align:center}
+#detail .v100-audit-total strong{font-size:25px;color:#fff;display:block;font-weight:600}
+#detail .v100-audit-legend{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 14px;font-size:12px}
+#detail .v100-audit-legend span{display:flex;align-items:center;gap:5px;color:#bcbec8}
+#detail .v100-audit-legend i{display:block;background:var(--issue);width:7px;height:7px;border-radius:50%}
+#detail .v100-audit-legend b{color:#eee;font-weight:600}
+#detail .v100-audit-view{padding:7px 17px!important;border-radius:999px!important;background:#292929!important;border:1px solid #ffffff18!important;color:#e1e1e1!important;font:inherit;font-size:12px!important;cursor:pointer}
+#detail .v100-audit-close{display:grid;place-items:center;width:38px;height:30px;align-self:center;margin:auto auto 0!important;padding:0!important;border:none!important;border-radius:0!important;background:transparent!important;color:#a0aeff!important;box-shadow:none!important;cursor:pointer}
+#detail .v100-audit-close svg{width:13px;height:13px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#detail .v100-audit-summary[hidden],#detail .v100-audit-close[hidden],#detail [data-ar81="matrix"]>[hidden]{display:none!important}
+#detail [data-ar81="matrix"] .v85-matrix-scroll{flex:0 1 auto;min-height:0}
+#hoverInfo,#navTip{transition:opacity .25s ease-in-out,transform .25s ease-in-out!important}
+#meDashboard.v100-contact-stable .meHero{animation:none!important;transform:none!important}
+@media(prefers-reduced-motion:reduce){#detail .nx75-stage.v100-revealed>*{animation:none!important}}

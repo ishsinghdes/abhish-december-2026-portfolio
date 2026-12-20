@@ -1,0 +1,29 @@
+
+/* V95 — fade through black, then lift the loading surface and dissolve into the app. */
+#v92-live-dialog[data-motion]{background:rgba(0,0,0,0)!important;transition:background-color 240ms ease}
+#v92-live-dialog[data-motion]::backdrop{background:#000;opacity:0;transition:opacity 240ms ease}
+#v92-live-dialog:is([data-motion="loading"],[data-motion="ready"],[data-motion="error"]){background:#000!important}
+#v92-live-dialog:is([data-motion="loading"],[data-motion="ready"],[data-motion="error"])::backdrop{opacity:1}
+#v92-live-dialog[data-motion] .v93-app-shell{opacity:0;transform:translateY(9px) scale(.98);transform-origin:50% 50%;transition:opacity 230ms ease,transform 340ms cubic-bezier(.22,.8,.25,1);background:#141414;outline:1px solid #ffffff19}
+#v92-live-dialog:is([data-motion="loading"],[data-motion="ready"],[data-motion="error"]) .v93-app-shell{opacity:1;transform:none;transition-delay:75ms}
+#v92-live-dialog[data-motion="ready"] .v93-app-shell{background:#080808;transition-delay:0ms}
+#v92-live-dialog[data-motion] .v92-live-controls{background:transparent;opacity:0;transform:translateY(4px);transition:opacity 200ms ease,transform 250ms ease}
+#v92-live-dialog:is([data-motion="loading"],[data-motion="ready"],[data-motion="error"]) .v92-live-controls{opacity:1;transform:none;transition-delay:115ms}
+#v92-live-dialog[data-motion] .v93-app-status{z-index:2;opacity:1;display:grid;place-content:center;background:#141414;transition:opacity 250ms ease}
+#v92-live-dialog[data-motion] .v95-loading-label{font-size:13px;line-height:1.5;letter-spacing:.02em;font-weight:500;color:#929292;background:linear-gradient(105deg,#777 32%,#e9e9e9 48%,#777 64%);background-size:280% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:v95-preview-shimmer 950ms ease-in-out infinite}
+@keyframes v95-preview-shimmer{0%{background-position:100% 0}100%{background-position:0 0}}
+#v92-live-dialog[data-motion] iframe{opacity:0;pointer-events:none;transition:opacity 260ms ease;z-index:1}
+#v92-live-dialog[data-motion="ready"] iframe{opacity:1;pointer-events:auto}
+#v92-live-dialog[data-motion="ready"] .v93-app-status{opacity:0;pointer-events:none}
+#v92-live-dialog[data-motion="error"] .v95-loading-label{animation:none;background:none;-webkit-text-fill-color:#aaa;color:#aaa}
+#v92-live-dialog[data-motion="closing"]{transition-delay:85ms}
+#v92-live-dialog[data-motion="closing"]::backdrop{transition-delay:85ms}
+#v92-live-dialog[data-motion="closing"] .v93-app-shell{opacity:0;transform:translateY(7px) scale(.98);transition:opacity 210ms ease,transform 260ms ease;pointer-events:none}
+#v92-live-dialog[data-motion="closing"] .v92-live-controls{opacity:0;transform:translateY(4px);transition-delay:0ms;pointer-events:none}
+#v92-live-dialog[data-motion="closing"] iframe{transition:none}
+#v92-live-dialog[data-motion="closing"].v95-was-ready iframe{opacity:1}
+#v92-live-dialog[data-motion="closing"].v95-was-ready .v93-app-status{opacity:0}
+@media(prefers-reduced-motion:reduce){
+ #v92-live-dialog[data-motion],#v92-live-dialog[data-motion]::backdrop,#v92-live-dialog[data-motion] :is(.v93-app-shell,.v92-live-controls,.v93-app-status,iframe){transition:none!important;transform:none!important}
+ #v92-live-dialog[data-motion] .v95-loading-label{animation:none;background:none;-webkit-text-fill-color:#b5b5b5;color:#b5b5b5}
+}

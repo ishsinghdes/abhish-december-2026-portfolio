@@ -1,10 +1,22 @@
 
 
-body.mode-switching .slot{transition:none!important}
-body.mode-switching .viewModes{opacity:1!important;pointer-events:auto!important;transform:none!important}
-#home.me-view .viewModes,body.case-open .viewModes{display:none!important}
-.viewModes{box-sizing:border-box!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;width:40px!important;height:56px!important;padding:3px!important;gap:2px!important;overflow:hidden!important;transform:none!important;transition:opacity .2s!important;z-index:43!important}
-.viewModes button{display:grid!important;place-items:center!important;flex:0 0 23px!important;width:32px!important;height:23px!important;padding:0!important;border-radius:8px!important;transform:none!important;box-shadow:none!important;color:#8e8e8e!important}
-.viewModes button[aria-pressed=true]{background:#303030!important;color:#fff!important}
-.viewModes svg{display:block!important;width:16px!important;height:16px!important;pointer-events:none!important;fill:none!important}
-@media(max-width:380px){.viewModes{width:32px!important;right:5px!important}.viewModes button{width:26px!important}}
+.heroReverse .reverseMail{translate:none!important;transform:none!important;margin:0 auto!important;padding:0!important;flex:none;position:relative!important;z-index:3;cursor:pointer;pointer-events:auto;transition:background .2s, color .2s,scale .2s}
+.heroReverse .reverseMail svg{display:block;width:18px;height:18px;margin:0!important;pointer-events:none}
+.heroReverse .reverseMail:hover,.heroReverse .reverseMail:focus-visible{background:var(--case-ink);color:var(--case-bg);scale:1.08}
+.heroReverse .reverseMessage{position:relative!important;z-index:2;margin:0!important;padding:0!important;text-align:center;max-width:90%}
+.heroReverse:before{content:'';position:absolute;inset:0;pointer-events:none;background:repeating-radial-gradient(ellipse at 50% 65%,transparent 0 24px,#ffffff12 25px 26px,transparent 28px 47px);opacity:0;animation:contactWave 5s ease-out infinite;transform-origin:50% 65%}
+@keyframes contactWave{0%,15%{opacity:0;transform:scale(.6)}30%{opacity:.75}65%,100%{opacity:0;transform:scale(1.45)}}
+@media(min-width:800px){
+:root{--width:clamp(247px,28.9vw,442px)}
+#detail .v36desktop{--v36height:clamp(255px,calc((100dvh - 225px)*.85),536px)}
+#detail .v36desktop .caseIntro{width:clamp(280px,28.9vw,408px)!important}
+#detail .v36desktop .v36panel{width:clamp(264px,28vw,408px);padding:18px;}
+#detail .v36desktop .v36media{width:clamp(340px,37.4vw,578px)}
+#detail .v36desktop .v36timeline{width:clamp(842px,78.2vw,1232px)}
+#detail .v36desktop .v39interviews{width:clamp(612px,62vw,893px)}
+#detail .v36desktop .v39designlead{width:clamp(289px,30.6vw,442px)}
+#detail .v36desktop .v36lead{width:280px}
+#detail .v36desktop .endLinks{align-self:flex-start!important;margin-top:46px!important;justify-content:flex-start!important;align-items:stretch!important}
+#detail .v36desktop .endLinks>*{text-align:center;white-space:nowrap;margin:0!important}
+}
+@media(prefers-reduced-motion:reduce){.heroReverse:before{animation:none;opacity:0}}

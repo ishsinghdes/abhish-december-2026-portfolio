@@ -1,0 +1,7 @@
+
+#detail[data-v41project="telecom"] .v36desktop .v36panel:has(.v88-slide){background:none!important;border:0!important;box-shadow:none!important;padding:0!important;width:calc(var(--v36height)*16/9)!important;height:var(--v36height)!important;min-height:0!important;overflow:visible!important}
+#detail .v88-slide{display:block;width:100%;border-radius:10px;overflow:hidden;background:#f4f5f7;margin:0!important}
+#detail .v88-slide iframe{display:block;width:100%;border:0;background:#f4f5f7;aspect-ratio:16/9}
+#detail[data-v41project="telecom"] .v36desktop .v88-slide{height:100%}
+#detail[data-v41project="telecom"] .v36desktop .v88-slide iframe{height:100%!important}
+@media(max-width:799px){#detail[data-v41project="telecom"] .chapterContent:has(.v88-slide){padding:0!important;background:transparent!important;overflow:visible!important}#detail .v88-slide iframe{aspect-ratio:auto;height:600px}}

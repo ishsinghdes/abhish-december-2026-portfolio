@@ -1,0 +1,62 @@
+
+#detail .v98-research-body{display:flex;flex-direction:column;gap:12px;min-width:0;min-height:0}
+#detail .v98-research-body[hidden],#detail .v98-research-open[hidden],#detail .v98-research-close[hidden]{display:none!important}
+#detail[data-v41project="nexa"] .nx77-research-group>.nx75-panel{position:relative;min-height:0}
+#detail .v98-research-open{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;width:100%;height:100%;min-height:116px;background:none!important;color:#f4f4f4!important;border:0!important;padding:15px 6px!important;text-align:center;cursor:pointer}
+#detail .v98-research-open strong{font-size:clamp(17px,1.55vw,23px);line-height:1.25;font-weight:500;max-width:220px}
+#detail .v98-research-open span{font-size:11px;font-weight:400;letter-spacing:.04em;display:inline-flex;align-items:center;gap:7px;color:#b7b7b7;background:#292929;border:1px solid #ffffff12;border-radius:30px;padding:6px 11px;transition:color .2s,background .2s}
+#detail .v98-research-open:hover span{color:#d8fa32;background:#363a23}
+#detail .v98-research-close{position:absolute;right:0;top:0;z-index:3;width:29px;height:29px;padding:0!important;border-radius:50%!important;display:grid;place-items:center;color:#d8fa32!important;background:#292929!important;border:1px solid #ffffff20!important;cursor:pointer;font-size:19px;line-height:1}
+#detail .v98-research-body>h3{padding-right:34px}
+#detail .v98-buyer-more{display:none}
+#detail .ar81-placeholder{background:none!important;border:0!important}
+#detail .v92-facts{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important;padding:7px!important;background:#0d0d0d!important;border-radius:19px!important}
+#detail .v92-facts>div{background:#242424!important;border:0!important;border-radius:13px!important;padding:16px!important;min-width:0;min-height:86px!important;overflow-wrap:anywhere}
+#detail .v92-facts .v98-fact-label{display:block;color:#aaa;font-size:12px;font-weight:400;margin:0 0 6px}
+#detail .v92-facts .v98-fact-value{display:block;color:var(--v92-accent)!important;font-size:clamp(14px,1.5vw,19px)!important;line-height:1.3!important;font-weight:600!important}
+#detail .v98-ai{background:radial-gradient(ellipse at 0 0,#a8d77138 0,#22593b30 18%,transparent 54%),#101010!important}
+#detail .v98-ai h3{color:#b6e9cb!important;margin:0!important}
+#detail .v98-ai-badge{align-self:flex-start;background:#303030;color:#ddd;font-size:11px;padding:5px 10px;border-radius:999px}
+#detail .v98-ai-tools{display:flex;flex-wrap:wrap;gap:6px}
+#detail .v98-ai-tools span{font-size:12px;color:#e1e1e1;background:#303030;border-radius:999px;padding:6px 11px}
+#detail .v98-ai-details{border-top:1px solid #ffffff26;margin-top:4px;min-width:0}
+#detail .v98-ai-details summary{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#b6e9cb;cursor:pointer;list-style:none;padding:13px 0;font-size:14px}
+#detail .v98-ai-details summary::-webkit-details-marker{display:none}
+#detail .v98-ai-details summary span::before{content:'+';font-size:22px;font-weight:400}
+#detail .v98-ai-details[open] summary span::before{content:'×'}
+#detail .v98-workflow{display:flex;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity;padding:8px 0 4px;min-width:0}
+#detail .v98-workflow::-webkit-scrollbar{display:none}
+#detail .v98-stage{position:relative;flex:1 0 112px;scroll-snap-align:start;min-width:0;padding:25px 13px 0 0}
+#detail .v98-stage:before{content:'';height:1px;background:#689780;width:100%;position:absolute;top:7px;left:5px}
+#detail .v98-stage:last-child:before{display:none}
+#detail .v98-stage:after{content:'';position:absolute;top:3px;left:0;width:9px;height:9px;background:#b6e9cb;border-radius:50%;box-shadow:0 0 0 3px #214431}
+#detail .v98-stage small{display:block;color:#b6e9cb;font-size:11px;font-weight:400;margin-bottom:5px}
+#detail .v98-stage b{font-size:14px;color:#eee;font-weight:500}
+#detail .v98-stage p{font-size:12px!important;line-height:1.4!important;margin-top:5px!important;color:#b9b9b9!important}
+.card[data-id="contact"] .cardGlint{background:linear-gradient(110deg,transparent 15%,#ffffff60 43%,transparent 68%);background-size:220% 100%;background-position:130% 0;opacity:0}
+.card[data-id="contact"]:hover .cardGlint,.card[data-id="contact"]:active .cardGlint,.card[data-id="contact"]:focus-visible .cardGlint{opacity:.85;animation:v98shine .8s ease-out both}
+.card[data-id="contact"]:hover .cardArt,.card[data-id="contact"]:active .cardArt{animation:v98jiggle .42s ease-out both}
+@keyframes v98shine{from{background-position:130% 0}to{background-position:-90% 0}}
+@keyframes v98jiggle{0%,100%{transform:rotate(0)}30%{transform:rotate(-.8deg) scale(1.012)}65%{transform:rotate(.65deg) scale(1.01)}}
+@media(min-width:800px){
+#detail[data-v41project="nexa"] .nx75-page.v36desktop .v36row>.nx77-research-group{grid-template-rows:minmax(0,1fr)!important;align-content:stretch!important}
+#detail[data-v41project="nexa"] .nx77-research-group>.nx75-panel{height:100%!important}
+#detail[data-v41project="nexa"] .nx77-research-group>.nx75-panel:has(.v98-research-open:not([hidden])){justify-content:center!important}
+#detail[data-v41project="nexa"] .nx77-research-group .v98-research-body{overflow-y:auto;scrollbar-width:thin;max-height:100%;padding-right:3px}
+}
+@media(max-width:799px){
+#detail .v98-research-open{min-height:110px}
+#detail .v98-research-body{padding:2px 0 8px}
+#detail .nx77-research-group .nx75-panel+.nx75-panel{margin-top:15px!important;padding-top:15px!important}
+#detail .nx77-research-group .nx75-panel+.nx75-panel .v98-research-close{top:15px}
+#detail .v98-buyer-more{display:inline-flex;align-items:center;align-self:flex-end;border:0!important;background:none!important;color:var(--buyer,#d8fa32)!important;font-size:12px!important;padding:5px 0!important;cursor:pointer}
+#detail .nx75-buyer-detail{position:relative!important;margin:9px 0 0!important;padding:13px!important;background:linear-gradient(145deg,color-mix(in srgb,var(--buyer) 12%,#202020),#202020 75%)!important;border:1px solid #ffffff15!important;border-radius:12px!important;min-height:0!important;gap:7px!important}
+#detail .nx75-buyer-detail:before{content:'';position:absolute;top:-6px;left:calc((var(--v98-selected,1) + .5) * 25% - 5px);width:10px;height:10px;transform:rotate(45deg);background:color-mix(in srgb,var(--buyer) 12%,#202020);border-top:1px solid #ffffff15;border-left:1px solid #ffffff15}
+#detail .nx75-buyer-detail .nx75-buyer-title>img,#detail .nx75-buyer-detail .nx75-buyer-title>svg{display:none!important}
+#detail .nx75-buyer-detail .nx75-buyer-title h4{font-size:19px!important;line-height:1.25!important}
+#detail .nx75-buyer-detail>p{font-size:13px!important;line-height:1.4!important;margin:0!important}
+#detail .nx75-buyer-detail:not(.v98-more-open)>blockquote,#detail .nx75-buyer-detail:not(.v98-more-open)>small,#detail .nx75-buyer-detail:not(.v98-more-open)>b{display:none!important}
+#detail .nx75-buyer-detail .nx75-buyer-title{min-height:0!important;margin:0!important}
+#detail .v92-facts>div{padding:13px!important;min-height:76px!important}
+}
+@media(prefers-reduced-motion:reduce){.card[data-id="contact"] .cardArt,.card[data-id="contact"] .cardGlint{animation:none!important}}

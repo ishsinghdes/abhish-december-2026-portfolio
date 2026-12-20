@@ -1,22 +1,10 @@
 
 
-.heroReverse .reverseMail{translate:none!important;transform:none!important;margin:0 auto!important;padding:0!important;flex:none;position:relative!important;z-index:3;cursor:pointer;pointer-events:auto;transition:background .2s, color .2s,scale .2s}
-.heroReverse .reverseMail svg{display:block;width:18px;height:18px;margin:0!important;pointer-events:none}
-.heroReverse .reverseMail:hover,.heroReverse .reverseMail:focus-visible{background:var(--case-ink);color:var(--case-bg);scale:1.08}
-.heroReverse .reverseMessage{position:relative!important;z-index:2;margin:0!important;padding:0!important;text-align:center;max-width:90%}
-.heroReverse:before{content:'';position:absolute;inset:0;pointer-events:none;background:repeating-radial-gradient(ellipse at 50% 65%,transparent 0 24px,#ffffff12 25px 26px,transparent 28px 47px);opacity:0;animation:contactWave 5s ease-out infinite;transform-origin:50% 65%}
-@keyframes contactWave{0%,15%{opacity:0;transform:scale(.6)}30%{opacity:.75}65%,100%{opacity:0;transform:scale(1.45)}}
-@media(min-width:800px){
-:root{--width:clamp(247px,28.9vw,442px)}
-#detail .v36desktop{--v36height:clamp(255px,calc((100dvh - 225px)*.85),536px)}
-#detail .v36desktop .caseIntro{width:clamp(280px,28.9vw,408px)!important}
-#detail .v36desktop .v36panel{width:clamp(264px,28vw,408px);padding:18px;}
-#detail .v36desktop .v36media{width:clamp(340px,37.4vw,578px)}
-#detail .v36desktop .v36timeline{width:clamp(842px,78.2vw,1232px)}
-#detail .v36desktop .v39interviews{width:clamp(612px,62vw,893px)}
-#detail .v36desktop .v39designlead{width:clamp(289px,30.6vw,442px)}
-#detail .v36desktop .v36lead{width:280px}
-#detail .v36desktop .endLinks{align-self:flex-start!important;margin-top:46px!important;justify-content:flex-start!important;align-items:stretch!important}
-#detail .v36desktop .endLinks>*{text-align:center;white-space:nowrap;margin:0!important}
-}
-@media(prefers-reduced-motion:reduce){.heroReverse:before{animation:none;opacity:0}}
+.casePage .caseBack{display:grid!important;place-items:center!important;padding:0!important;align-content:center!important;justify-items:center!important}
+.casePage .caseBack svg{position:static!important;transform:none!important;translate:none!important;width:20px!important;height:20px!important;margin:0!important;display:block!important;overflow:visible;stroke-width:1.8}
+body.v37morph .caseDock{visibility:hidden!important;pointer-events:none!important}
+.v37flight{position:fixed;z-index:1000;pointer-events:none;display:grid;place-items:center;overflow:hidden;border:1px solid #ffffff30;border-radius:999px;box-shadow:0 8px 24px #0005;background:#080808;transform-origin:center;contain:layout paint}
+.v37flight .v37core{position:absolute;inset:4px;border-radius:999px;opacity:0;transform:scale(.65)}
+.v37flight .v37ghost{display:flex;gap:4px;align-items:center;justify-content:center;width:100%;height:100%;padding:4px;white-space:nowrap;overflow:hidden}
+.v37ghost>span{border-radius:999px;background:#202020;color:#fff;display:grid;place-items:center;height:100%;flex:1;font-size:12px;font-weight:700}
+.v37ghost>span:first-child{flex:2;background:#2010df;color:#fff}

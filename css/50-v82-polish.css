@@ -1,0 +1,79 @@
+/* V82 — ARENA dark presentation and shared interaction refinements */
+#detail[data-v41project="arena"] .ar81-panel{--paper:#121212;--blue:#a0aeff;--ink:#f5f5f7;--muted:#c3c5cc;--edge:#353744;--orange:#8295ff;border-color:#333!important;background:#121212!important;color:var(--ink)!important}
+#detail[data-v41project="arena"] .ar81-panel button{color:var(--ink);border-color:#424550;background:#1c1d22}
+#detail[data-v41project="arena"] .ar81-panel button[aria-pressed=true]{background:#283aab;color:#fff;border-color:#7184f5}
+#detail[data-v41project="arena"] .ar81-panel .ar81-figure button{background:#ededed}
+#detail[data-v41project="arena"] .ar81-panel .ar81-figure figcaption{color:#c3c5cc!important}
+#detail .ar81-bar{background:#2b2d35}
+#detail .ar81-ring{background:conic-gradient(#7185ff 0 93.333%,#2a2d3c 93.333%)}
+#detail .ar81-bench-scores i{background:linear-gradient(90deg,#7185ff var(--score),#2a2d3c var(--score))}
+#detail .ar81-dots button{background:#50525e!important}
+#detail .ar81-dots button[aria-pressed=true]{background:#a0aeff!important}
+#detail .ar81-stage{background:linear-gradient(130deg,color-mix(in srgb,var(--c) 20%,#16171d),#17181e 85%);border:1px solid color-mix(in srgb,var(--c) 45%,#303039);min-height:126px;color:#f5f5f7}
+#detail .ar81-stage h4,#detail .ar81-stage b{color:#eef0ff!important}
+#detail .ar81-time button{color:#e8e9ef!important}
+#detail .ar81-time button[aria-pressed=true] i{box-shadow:0 0 0 2px #121212,0 0 0 3px var(--c)}
+#detail .ar81-ia{background:radial-gradient(ellipse at center,#26306460,transparent 75%);min-height:225px;overflow:visible}
+#detail .ar81-ia:before{background:linear-gradient(#8c9af31a 1px,transparent 1px),linear-gradient(90deg,#8c9af31a 1px,transparent 1px);background-size:24px 24px}
+#detail .ar81-root{background:#283aab;color:white}
+#detail .ar81-branches span{background:#23252e;color:#f2f2f4;border-color:#879bff}
+#detail .ar81-placeholder{background:radial-gradient(ellipse,#26306464,transparent 80%)}
+#detail .ar81-ia-mob>div,#detail .ar82-wire{color:#171922!important;background:#f4f5f8;border:1px solid #a8adbc;box-shadow:0 10px 24px #0006}
+#detail .ar81-ia-mob>div{width:160px;max-width:47%;min-height:205px;height:auto;box-sizing:border-box}
+#detail[data-v41project="arena"] .ar81-panel :is(.ar81-ia-mob,.ar82-wire) button{background:#e7e9f0!important;border:1px solid #c6cad5!important;color:#222633!important}
+#detail[data-v41project="arena"] .ar81-panel :is(.ar81-ia-mob,.ar82-wire) button[aria-pressed=true]{background:#171c8f!important;border-color:#171c8f!important;color:white!important}
+#detail[data-v41project="arena"] .ar81-panel :is(.ar81-ia-mob,.ar82-wire) :is(small,span){color:#343849!important}
+#detail .ar82-wire{width:min(100%,600px);justify-self:center;border-radius:10px;padding:9px;display:grid;gap:8px;box-sizing:border-box}
+#detail .ar82-wire-head{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px;background:#171c8f;color:#fff;border-radius:5px;font-size:12px}
+#detail[data-v41project="arena"] .ar81-panel .ar82-wire-head span{color:white!important}
+#detail .ar82-wire-nav{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+#detail .ar82-wire-nav button{font-size:10px!important;line-height:1.15;white-space:normal;padding:6px 2px!important;overflow-wrap:anywhere}
+#detail .ar82-wire-body{display:grid;gap:7px;background:white;padding:8px;border-radius:5px}
+#detail .ar82-wire-body b{font-size:12px;color:#171c8f}
+#detail .ar82-wire-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+#detail .ar82-wire-grid span{background:#e7e9ef;display:grid;gap:4px;text-align:center;align-content:center;border-radius:3px;padding:6px;font-size:10px}
+#detail .ar82-wire-grid span i{height:12px;width:60%;justify-self:center;border-radius:3px;background:#bfc5d4}
+#detail .ar82-ia-toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#detail .ar82-ia-toolbar .ar81-tabs{flex:1;min-width:0}
+#detail .ar82-ia-toolbar .ar81-tabs button{padding:7px 5px}
+#detail[data-v41project="arena"] [data-chapter="outcome"] .ar82-impact{background:#121212!important;border:1px solid #353535!important;border-radius:13px;padding:18px;color:#f5f5f7!important;display:flex;flex-direction:column;gap:13px;box-sizing:border-box}
+#detail[data-v41project="arena"] [data-chapter="outcome"] .ar82-impact h3{color:white!important;margin:0!important;font-size:clamp(22px,2vw,30px)!important;line-height:1.15!important}
+#detail .ar82-impact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;align-items:stretch}
+#detail .ar82-impact-grid>div{border:1px solid #383b48;background:#202128;border-radius:9px;padding:12px;min-width:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:7px}
+#detail .ar82-impact-grid strong{color:#a0aeff!important;font-size:clamp(28px,3vw,45px);line-height:1;font-weight:750;letter-spacing:-.06em}
+#detail .ar82-impact-grid h4{color:#a0aeff!important;margin:0!important;font-size:15px!important;line-height:1.2!important}
+#detail .ar82-impact-grid p{color:#eee!important;margin:0!important;font-size:12px!important;line-height:1.35!important}
+#detail .ar82-impact-grid small{color:#c4c5ce!important;font-size:12px}
+#detail[data-v41project="nexa"] .nx76-demo-tabs{scrollbar-width:none!important;scrollbar-color:transparent transparent!important;overscroll-behavior-x:contain;mask-image:linear-gradient(to right,transparent 0,#000 var(--fade-left,0px),#000 calc(100% - var(--fade-right,0px)),transparent 100%);-webkit-mask-image:linear-gradient(to right,transparent 0,#000 var(--fade-left,0px),#000 calc(100% - var(--fade-right,0px)),transparent 100%);padding-inline:4px!important}
+#detail[data-v41project="nexa"] .nx76-demo-tabs::-webkit-scrollbar{display:none!important}
+#detail[data-v41project="nexa"] [data-nx-panel="journey"] :is(.nx75-journey-detail,.nx76-step-detail)>div{align-content:start;align-items:start}
+#detail[data-v41project="nexa"] .nx75-journey-detail{grid-template-rows:1fr;align-items:stretch;min-height:125px;box-sizing:border-box}
+#detail[data-v41project="nexa"] [data-nx-panel="journey"] .nx75-journey-detail>div{min-height:90px;box-sizing:border-box}
+#detail[data-v41project="nexa"] .nx75-canvas-inner{flex:none;max-width:none!important}
+#detail[data-v41project="nexa"] .nx75-canvas-inner.desktop.wire{width:min(100%,740px)!important}
+#detail[data-v41project="nexa"] .nx75-canvas-inner.mobile.wire{width:min(235px,90%)!important}
+#detail[data-v41project="nexa"] .nx75-canvas-inner .nx75-wire{width:100%;box-sizing:border-box;min-width:0}
+#detail[data-v41project="nexa"] .nx75-wire .nx75-wirenav button{background:#fff!important;color:#242424!important;border:1px solid #bcbec0!important;min-width:0;overflow-wrap:anywhere}
+#detail[data-v41project="nexa"] .nx75-wire .nx75-wirenav button[aria-pressed=true]{background:#252525!important;color:white!important;border-color:#252525!important}
+#detail[data-v41project="nexa"] .nx75-wire :is(.nx75-wirebody,.nx75-wirebody *){color:#242424!important}
+#detail[data-v41project="nexa"] .nx75-wirehead :is(b,span){color:white!important}
+#detail[data-v41project="nexa"] .nx75-wirenav{grid-template-columns:repeat(6,minmax(0,1fr))}
+#detail[data-v41project="nexa"] .nx75-canvas-inner.mobile.wire .nx75-wirenav{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(min-width:800px){
+ #detail[data-v41project="arena"] .ar82-impact.v36panel{width:clamp(430px,43vw,630px)!important;max-height:var(--v36height)!important;overflow-y:auto;height:auto!important;align-self:flex-start!important}
+ #detail[data-v41project="arena"] .v36desktop .ar81-panel{scrollbar-color:#55586a transparent;overscroll-behavior-y:contain}
+ #detail[data-v41project="nexa"] .v36desktop [data-nx-panel="journey"] .nx75-journey-detail{height:136px;min-height:136px}
+}
+@media(max-width:799px){
+ #detail[data-v41project="nexa"] .nx76-step-detail:not(:empty){display:grid!important;grid-template-rows:repeat(3, 82px);align-items:stretch}
+ #detail[data-v41project="nexa"] [data-nx-panel="journey"] .nx76-step-detail>div{min-height:82px;box-sizing:border-box}
+ #detail .ar82-wire-nav{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #detail .ar82-impact-grid>div{padding:11px}
+ #detail .ar82-impact-grid p{font-size:12px!important}
+ #detail .ar81-stage .ar81-grid>div{min-height:54px}
+}
+@media(max-width:365px){#detail .ar82-impact-grid>div{padding:9px}#detail .ar82-impact-grid p{font-size:11px!important}#detail .ar82-wire-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+@media(max-width:365px){#detail[data-v41project="nexa"] .nx76-step-detail:not(:empty){grid-template-rows:repeat(3,96px)}#detail[data-v41project="nexa"] [data-nx-panel="journey"] .nx76-step-detail>div{min-height:96px}}
+
+#detail .nx75-canvas.dragging{touch-action:pan-y!important}
