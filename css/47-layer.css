@@ -163,7 +163,7 @@
 .nx75-lightbox img{display:block;max-width:88vw;max-height:78vh;object-fit:contain}
 .nx75-lightbox button{position:absolute;right:8px;top:5px;border:0;border-radius:50%;font-size:25px;background:#111;color:white;width:35px;height:35px;cursor:pointer}
 .nx75-lightbox p{font:13px system-ui;padding:10px 0 0;margin:0}
-@media(min-width:800px){
+@media(min-width:800px) and (min-height:540px){
  #detail .nx75-page.v36desktop .v36row>.nx75-panel{width:clamp(350px,34vw,480px)!important;min-height:0!important;height:auto!important;gap:12px}
  #detail .nx75-page.v36desktop .v36row>.nx75-panel.nx75-wide{width:clamp(600px,62vw,850px)!important}
  #detail .nx75-page.v36desktop .v36row>.nx75-panel[data-nx-panel="method"]{width:clamp(720px,74vw,1040px)!important}
@@ -172,7 +172,7 @@
  #detail .nx75-page.v36desktop .nx75-panel .nx75-stage img{max-height:100px}
  #detail .nx75-page.v36desktop .nx75-panel[data-nx-panel="workpair"]{min-height:0}
 }
-@media(max-width:799px){
+@media(max-width:799px), (max-height:539px){
  #detail .nx75-page .chapterContent{display:flex!important;flex-direction:column!important;gap:12px!important;min-width:0!important}
  #detail .nx75-page .chapterContent>.nx75-panel{width:100%!important;max-width:100%!important;padding:16px!important;gap:13px}
  #detail .nx75-timeline{grid-template-columns:1fr;gap:15px}
@@ -213,7 +213,7 @@
 #detail .nx75-process i{font-style:normal;color:var(--accent)}
 #detail .nx75-buyer img{display:block;width:70px!important;height:58px!important;object-fit:cover;border-radius:4px;cursor:pointer!important}
 #detail .nx75-buyer-title img{width:95px!important;height:90px!important}
-@media(max-width:799px){#detail .nx75-buyer img{width:92px!important;height:75px!important}}
+@media(max-width:799px), (max-height:539px){#detail .nx75-buyer img{width:92px!important;height:75px!important}}
 /* V76 — local NEXA refinements */
 #detail[data-v41project="nexa"] .nx75-page .nx75-panel.nx75-dark{--panel:#111;--ink:#f5f5f5;--sub:#bcbec0;--line:#ffffff26;--soft:#ffffff0b;--accent:#d8fa32;background:#111!important;color:#f5f5f5!important}
 #detail[data-v41project="nexa"] .nx75-panel.nx75-dark :is(h3,h4){color:#f5f5f5!important}
@@ -321,7 +321,7 @@
 #detail .nx76-gallery-dots{display:flex;justify-content:center;gap:6px}
 #detail .nx76-gallery-dots button{padding:0;width:8px;height:8px;border-radius:50%;background:#555}
 #detail .nx76-gallery-dots button[aria-pressed=true]{width:22px;border-radius:5px;background:#d8fa32}
-@media(min-width:800px){
+@media(min-width:800px) and (min-height:540px){
  #detail[data-v41project="nexa"] .nx75-page.v36desktop .v36panel{transform:none!important;opacity:1!important;will-change:auto!important}
  #detail[data-v41project="nexa"] .nx75-page.v36desktop .caseInner{translate:none!important}
  #detail[data-v41project="nexa"] .nx75-page.v36desktop .v36row{align-items:flex-start!important}
@@ -330,7 +330,7 @@
  #detail[data-v41project="nexa"] .nx75-page.v36desktop .nx75-panel[data-nx-panel="journey"]{width:clamp(650px,73vw,1000px)!important}
  #detail .nx75-canvas{height:clamp(250px,43vh,420px)}
 }
-@media(max-width:799px){
+@media(max-width:799px), (max-height:539px){
  #detail .nx75-principles>div{padding:10px;gap:6px}
  #detail .nx75-principles h4{font-size:16px!important;overflow-wrap:anywhere}
  #detail .nx75-principles b{font-size:12px}
@@ -357,7 +357,7 @@
  #detail .nx75-mapnav button:before{display:none}
  #detail .nx76-slide .nx75-picture,#detail .nx76-slide video{height:clamp(180px,35vh,320px)}
 }
-@media(min-width:800px){
+@media(min-width:800px) and (min-height:540px){
  #detail[data-v41project="nexa"] .nx75-page.v36desktop{align-items:center!important}
  #detail[data-v41project="nexa"] .nx75-page.v36desktop .caseInner{align-self:center!important}
  #detail[data-v41project="nexa"] .nx75-page.v36desktop .v36section .chapterHead{top:auto!important;left:48px!important;transform:none!important}
@@ -402,7 +402,7 @@
 #detail .nx76-ia-mode{margin-inline-start:auto}
 #detail .nx76-gallery-dots button{width:9px;height:9px}
 #detail .nx76-gallery-dots button[aria-pressed=true]{width:25px}
-@media(min-width:800px){
+@media(min-width:800px) and (min-height:540px){
  #detail[data-v41project="nexa"] .nx75-page.v36desktop .v36row>.nx77-research-group{width:clamp(1000px,115vw,1460px)!important;grid-template-columns:repeat(3,minmax(0,1fr));height:var(--v36height)!important;max-height:var(--v36height)!important;align-items:stretch;align-content:start;padding:22px!important}
  #detail[data-v41project="nexa"] .nx75-page.v36desktop .v36row>.nx77-arche-group{width:clamp(1000px,111vw,1400px)!important;grid-template-columns:1fr 1.18fr;height:var(--v36height)!important;max-height:var(--v36height)!important;align-items:stretch;align-content:start;padding:22px!important}
  #detail[data-v41project="nexa"] .nx77-group>.nx75-panel+ .nx75-panel{border-left:1px solid #363636!important;padding-left:24px!important;margin-left:24px}
@@ -415,7 +415,7 @@
  #detail .nx77-group .nx76-method-visual{height:clamp(270px,33vh,340px);min-height:clamp(270px,33vh,340px)}
  #detail .nx77-group .nx75-heur-detail{min-height:85px}
 }
-@media(max-width:799px){
+@media(max-width:799px), (max-height:539px){
  #detail[data-v41project="nexa"] .nx77-group{grid-template-columns:minmax(0,1fr);padding:16px!important;overflow:visible!important;max-height:none!important;height:auto!important}
  #detail[data-v41project="nexa"] .nx77-group>.nx75-panel+ .nx75-panel{border-top:1px solid #363636!important;padding-top:23px!important;margin-top:23px}
  #detail[data-v41project="nexa"] .nx77-group>.nx75-panel+ .nx75-panel:before{content:'↓';left:calc(50% - 12px);top:-12px}
@@ -529,12 +529,12 @@
 #detail .nx78-mood-graphic>div:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,#111 1%,#111b 26%,transparent 72%)}
 #detail .nx78-mood-graphic svg{display:block;position:absolute;inset:0;width:100%;height:100%}
 #detail .nx78-mood-graphic span{position:absolute;left:8px;right:8px;bottom:14px;z-index:1;font-size:clamp(13px,1.5vw,20px);line-height:1.15;font-weight:620;letter-spacing:-.03em;text-align:center;color:#f4f4f4!important}
-@media(min-width:800px){
+@media(min-width:800px) and (min-height:540px){
  #detail[data-v41project="nexa"] .nx75-page.v36desktop .v36row>.nx75-panel[data-nx-panel="principles"]{width:clamp(740px,76vw,1100px)!important}
  #detail .nx78-feature-visual{height:clamp(105px,16vh,145px)}
  #detail .nx78-mood-graphic,#detail .nx78-mood-graphic>div{height:clamp(230px,38vh,420px)}
 }
-@media(max-width:799px){
+@media(max-width:799px), (max-height:539px){
  #detail[data-v41project="nexa"] .nx77-arche-group .nx76-method-visual{height:230px;min-height:230px}
  #detail .nx77-arche-group .nx76-axis-cards{grid-template-columns:1fr 1fr;gap:8px}
  #detail .nx77-arche-group .nx76-axis-cards>div+div{padding-left:10px}
@@ -566,8 +566,8 @@
 }
 @media(max-width:350px){#detail .nx78-principles{grid-template-columns:1fr}#detail .nx78-feature-visual{height:140px}}
 #detail .nx77-arche-group .nx77-exact-plot{max-width:420px}
-@media(min-width:800px) and (max-height:800px){#detail .nx77-arche-group .nx77-exact-plot{max-width:330px}}
-@media(max-width:799px){#detail .nx77-arche-group .nx77-exact-plot{max-width:340px}}
+@media(min-width:800px) and (min-height:540px) and (max-height:800px){#detail .nx77-arche-group .nx77-exact-plot{max-width:330px}}
+@media(max-width:799px), (max-height:539px){#detail .nx77-arche-group .nx77-exact-plot{max-width:340px}}
 /* The mood imagery meets without borders; text remains part of the graphic. */
 #detail .nx78-mood-graphic{border:0!important;background:transparent!important;border-radius:0!important}
 
@@ -597,7 +597,7 @@
 #detail .nx75-serif,#detail .nx75-serif-copy{font-family:"Kepler Std","Kepler",Georgia,serif}
 #detail .nx75-sans,#detail .nx75-type>p:not(.nx75-serif-copy){font-family:"Fira Sans",Arial,sans-serif}
 #detail .nx79-scrub{display:none}
-@media(min-width:800px){
+@media(min-width:800px) and (min-height:540px){
  #detail[data-v41project="nexa"] .nx75-page.v36desktop .v36row>.nx75-panel:is([data-nx-panel="system"],[data-nx-panel="angle"],[data-nx-panel="gallery"]){height:var(--v36height)!important;max-height:var(--v36height)!important;min-height:0!important;align-self:flex-start!important;box-sizing:border-box}
  #detail[data-v41project="nexa"] .nx75-page.v36desktop .v36row>.nx75-panel[data-nx-panel="gallery"] .nx76-gallery-track{flex:1;min-height:0}
  #detail[data-v41project="nexa"] .nx75-page.v36desktop .v36row>.nx75-panel[data-nx-panel="gallery"] .nx76-slide{height:100%}
@@ -606,7 +606,7 @@
  #detail[data-v41project="nexa"] .nx75-page.v36desktop [data-nx-panel="gallery"] .nx76-slide .nx75-picture img{max-height:100%!important;max-width:100%!important}
  #detail[data-v41project="nexa"] .nx75-page.v36desktop [data-nx-panel="interviews"] .nx79-interview-track .nx75-picture{height:clamp(130px,calc(var(--v36height) - 100px),370px)}
 }
-@media(max-width:799px){
+@media(max-width:799px), (max-height:539px){
  #detail[data-v41project="nexa"] .nx75-progress{display:none}
  #detail[data-v41project="nexa"] .nx79-scrub{position:fixed;z-index:76;top:max(70px,env(safe-area-inset-top));bottom:100px;right:0;width:26px;display:block;touch-action:none;cursor:ns-resize;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s;outline-offset:-3px}
  #detail[data-v41project="nexa"] .nx79-scrub.visible{opacity:1;visibility:visible;pointer-events:auto}

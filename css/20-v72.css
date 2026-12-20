@@ -13,4 +13,4 @@
 #meDashboard .v71musicStats>div{background:#0d091d40}#meDashboard .v71artist small{color:#fff!important}
 #intro .stampDock a{display:flex!important;align-items:center;justify-content:center;gap:6px;padding:0 16px!important;min-width:64px!important;width:auto!important}#intro .stampDock a svg{width:15px;height:15px;flex:none}#intro .stampDock button{padding-inline:25px!important}
 #menu #menuLinks{width:calc(100% - 2 * var(--pad))!important;max-width:780px!important;margin-inline:auto!important;box-sizing:border-box} 
-@media(max-width:799px){#menu #menuLinks{width:calc(100% - 2 * clamp(12px,3.5vw,24px))!important}#menu #menuLinks summary:after{margin-right:0}}
+@media(max-width:799px), (max-height:539px){#menu #menuLinks{width:calc(100% - 2 * clamp(12px,3.5vw,24px))!important}#menu #menuLinks summary:after{margin-right:0}}

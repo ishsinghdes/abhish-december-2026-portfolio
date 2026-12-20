@@ -1,4 +1,4 @@
-@media(min-width:800px){
+@media(min-width:800px) and (min-height:540px){
  #detail .v36desktop .v46paper{background:#e5e5e5!important;color:#141414!important;border-color:#ddd!important}
  #detail .v36desktop .v46paper :is(p,h3,h4,figcaption){color:#141414!important}
  #detail .v46tags{display:grid;gap:8px}#detail .v46tags>div{display:flex;flex-wrap:wrap;gap:5px}#detail .v46tags span{background:#101010;color:#fff;border-radius:99px;padding:6px 10px;font-size:12px}#detail .v46tags h4{font-size:13px!important}

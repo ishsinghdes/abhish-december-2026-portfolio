@@ -1,10 +1,10 @@
 /* V87: chapter-aligned settling, viewport fades and compact Telecom Tracker specimens. */
 #detail:not([hidden])::after{content:"";position:fixed;pointer-events:none;z-index:90;opacity:0;transition:opacity .18s ease}
-@media(max-width:799px){#detail:not([hidden])::after{left:0;right:0;bottom:0;height:calc(116px + env(safe-area-inset-bottom));background:linear-gradient(to bottom,transparent,rgba(0,0,0,.28) 37%,rgba(0,0,0,.87) 76%,#000);opacity:1}}
-@media(min-width:800px){#detail:not([hidden])::after{top:0;right:0;bottom:0;width:42px;background:linear-gradient(to right,transparent,rgba(0,0,0,.52));opacity:0}#detail.v87-has-next:not([hidden])::after{opacity:1}}
+@media(max-width:799px), (max-height:539px){#detail:not([hidden])::after{left:0;right:0;bottom:0;height:calc(116px + env(safe-area-inset-bottom));background:linear-gradient(to bottom,transparent,rgba(0,0,0,.28) 37%,rgba(0,0,0,.87) 76%,#000);opacity:1}}
+@media(min-width:800px) and (min-height:540px){#detail:not([hidden])::after{top:0;right:0;bottom:0;width:42px;background:linear-gradient(to right,transparent,rgba(0,0,0,.52));opacity:0}#detail.v87-has-next:not([hidden])::after{opacity:1}}
 #detail .nx75-stage.v87-line-reveal::before{animation:v87DrawLine 440ms cubic-bezier(.22,.75,.28,1) both}
 @keyframes v87DrawLine{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
-@media(max-width:799px){@keyframes v87DrawLine{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}}
+@media(max-width:799px), (max-height:539px){@keyframes v87DrawLine{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}}
 @media(prefers-reduced-motion:reduce){#detail::after{transition:none!important}#detail .nx75-stage.v87-line-reveal::before{animation:none!important}}
 #detail[data-v41project="telecom"] .v87-telecom-demo{background:#17171a;color:#fff;border:1px solid #ffffff21;border-radius:12px;padding:14px;display:grid;gap:12px;min-width:0}
 #detail .v87-telecom-demo output{color:#ffd3ca;font-weight:700;font-size:26px;letter-spacing:-.04em}

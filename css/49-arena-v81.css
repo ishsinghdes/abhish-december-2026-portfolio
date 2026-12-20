@@ -74,13 +74,13 @@
 #detail .ar81-emi-value{font-size:30px;font-weight:800;color:var(--blue)}
 #detail .ar81-progress{position:fixed;z-index:70;top:0;left:0;right:0;height:3px;background:#ffffff21;pointer-events:none}
 #detail .ar81-progress i{display:block;height:100%;background:#ffed39;width:0}
-@media(min-width:800px){
+@media(min-width:800px) and (min-height:540px){
 #detail[data-v41project="arena"] .v36desktop .ar81-panel{width:clamp(400px,39vw,580px);height:var(--v36height,500px)!important;max-height:var(--v36height,500px)!important;overflow:auto;scrollbar-width:thin;scrollbar-color:#c1c5d6 transparent;justify-content:flex-start!important;flex:none}
 #detail[data-v41project="arena"] .v36desktop .ar81-wide{width:clamp(600px,55vw,800px)}
 #detail[data-v41project="arena"] .v36desktop .ar81-narrow{width:clamp(350px,32vw,490px)}
 #detail .ar81-panel h3{flex:none}
 }
-@media(max-width:799px){
+@media(max-width:799px), (max-height:539px){
 #detail[data-v41project="arena"] .ar81-panel{padding:17px;width:100%;height:auto;overflow:visible;margin:0}
 #detail .ar81-time{grid-template-columns:1fr;gap:9px}
 #detail .ar81-time button{grid-template-columns:7px 1fr;align-items:center;gap:10px;font-size:14px}

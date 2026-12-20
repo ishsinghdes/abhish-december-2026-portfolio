@@ -10,7 +10,7 @@
 #detail .v64impact h4{font-size:18px!important;margin:0 0 8px!important}
 #detail .v64impact p{font-size:13px!important;line-height:1.4!important;margin:0 0 10px!important}
 #detail .v64impact .v64note{font-size:11px!important;margin:10px 0 0!important}
-@media(min-width:800px){#detail .v36desktop .v36panel:has(>.v64impact){padding:0!important;background:#141414!important;border-color:#292929!important;min-height:0!important;height:auto!important;width:clamp(345px,36vw,520px)!important;max-width:none!important;overflow:visible!important}#detail .v64impact{padding:16px!important}#detail .v64impact .v64targets strong{font-size:clamp(17px,1.6vw,23px)!important}}
+@media(min-width:800px) and (min-height:540px){#detail .v36desktop .v36panel:has(>.v64impact){padding:0!important;background:#141414!important;border-color:#292929!important;min-height:0!important;height:auto!important;width:clamp(345px,36vw,520px)!important;max-width:none!important;overflow:visible!important}#detail .v64impact{padding:16px!important}#detail .v64impact .v64targets strong{font-size:clamp(17px,1.6vw,23px)!important}}
 #meDashboard .meNative{position:relative;isolation:isolate;overflow:hidden;border:0!important;outline:0!important;box-shadow:none!important;background:#080808!important}
 #meDashboard .meNative .v65glow{position:absolute;width:360px;height:360px;left:0;top:0;border-radius:50%;background:radial-gradient(circle closest-side,#f9ffd48c 0%,#dbf26756 17%,#66cc863a 38%,#1f65321a 58%,transparent 100%);pointer-events:none;z-index:-1;transform:translate3d(-180px,-180px,0);will-change:transform}
 #meDashboard .meNative>*:not(.v65glow){position:relative;z-index:1}

@@ -2,7 +2,7 @@
 #detail .nx75-progress,#detail .ar81-progress,#detail .nx79-scrub{display:none!important}
 #detail .v85-desktop-progress{position:fixed;z-index:74;top:0;left:0;right:0;height:3px;background:#ffffff20;pointer-events:none}
 #detail .v85-desktop-progress i{display:block;width:var(--read,0%);height:100%;background:var(--case-accent,#f5ad9b);transition:width 80ms linear}
-@media(max-width:799px){#detail .v85-desktop-progress{display:none!important}}
+@media(max-width:799px), (max-height:539px){#detail .v85-desktop-progress{display:none!important}}
 /* Tiny visual indicators; keep a larger hit target for touch and keyboard. */
 #detail[data-v41project="arena"] .ar81-dots,
 #detail[data-v41project="nexa"] :is(.nx76-gallery-dots,.nx79-interview-dots){gap:2px!important;align-items:center!important;min-height:22px}
@@ -72,7 +72,7 @@
 #detail[data-v41project="crisis"] .tc84-panel .tc84-ui{color-scheme:light}
 #detail[data-v41project="crisis"] .tc84-panel .tc84-ui .tc84-spec :is(input[type=checkbox],input[type=radio]){accent-color:#2d3d80;color-scheme:light}
 #detail[data-v41project="crisis"] .tc84-panel .tc84-ui .tc84-spec-grid h4{color:#5a5d69!important}
-@media(min-width:800px){
+@media(min-width:800px) and (min-height:540px){
  #detail[data-v41project="arena"] .v36desktop .ar81-panel{height:auto!important;min-height:var(--v36height)!important;max-height:var(--v36height)!important;overflow-y:auto!important;overflow-x:hidden!important;scrollbar-width:thin;align-content:start;gap:10px!important}
  #detail[data-v41project="arena"] .v36desktop [data-ar81="values"] .ar81-figure img{max-height:clamp(110px,calc(var(--v36height) - 285px),210px)!important}
  #detail[data-v41project="arena"] .v36desktop [data-ar81="audit"] .ar81-stat{font-size:clamp(40px,4.3vw,62px)}
@@ -82,5 +82,5 @@
  #detail[data-v41project="arena"] .v36desktop [data-ar81="finance"]{width:clamp(365px,37vw,540px)!important}
  #detail[data-v41project="arena"] .v36desktop [data-ar81="finance"] .ar81-divider{padding-top:8px}
 }
-@media(max-width:799px){#detail[data-v41project="arena"] [data-ar81="media"] .ar81-figure button{width:100%!important}#detail .v85-matrix-scroll{max-height:340px}}
+@media(max-width:799px), (max-height:539px){#detail[data-v41project="arena"] [data-ar81="media"] .ar81-figure button{width:100%!important}#detail .v85-matrix-scroll{max-height:340px}}
 @media(prefers-reduced-motion:reduce){#detail .v85-desktop-progress i{transition:none}}

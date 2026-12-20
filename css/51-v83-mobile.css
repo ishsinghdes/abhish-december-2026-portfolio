@@ -1,5 +1,5 @@
 /* V83 — mobile-only presentation polish */
-@media(max-width:799px){
+@media(max-width:799px), (max-height:539px){
  #detail[data-v41project="arena"] :is([data-chapter="research"],[data-chapter="design"])>.chapterContent{
    display:flex!important;flex-direction:column!important;gap:14px!important;
  }

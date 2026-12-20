@@ -40,7 +40,7 @@
   const d=page.querySelector('[data-chapter="outcome"]'),dest=d?.querySelector(isDesk()?'.v36row':'.chapterContent');if(!dest||dest.querySelector('.ar82-impact'))return;
   // Keep the original outcome claims; consolidate them into four equal-grid items.
   const box=document.createElement('article');box.className='ar82-impact'+(isDesk()?' v36panel':'');
-  box.innerHTML='<h3>Improved outcomes</h3><div class="ar82-impact-grid"><div><strong>10–15M</strong><small>Approximate monthly visitors</small></div><div><strong>~27%</strong><small>Traffic increase after launch</small></div><div><h4>Deliverable</h4><p>Redesigned ARENA website nationwide, across mobile, desktop web and tablet. Easier access to vehicle information and configuration.</p></div><div><h4>Dealership visibility</h4><p>Soon after launch, dealerships began receiving calls about the new site and the car configurator.</p></div></div>';
+  box.innerHTML='<h3>Reported ARENA results</h3><div class="ar82-impact-grid"><div><strong>10–15M</strong><small>Monthly visitors to ARENA</small></div><div><strong>~2.7%</strong><small>Traffic increase after launch</small></div><div><h4>Deliverable</h4><p>The redesign brought model details and the configurator together across mobile, tablet and desktop.</p></div><div><h4>Dealership visibility</h4><p>Soon after launch, dealerships began receiving calls about the new site and the car configurator.</p></div></div>';
   dest.replaceChildren(box);
  }
  const initialized=new WeakSet();
@@ -48,7 +48,7 @@
  function patch(){
   if(!supported())return;const page=detail.querySelector('.casePage');if(!page)return;
   impact(page);
-  for(const t of page.querySelectorAll('.nx76-demo-tabs,.nx78-journey,.ar81-time')){if(!initialized.has(t)){initialized.add(t);t.addEventListener('scroll',()=>fade(t),{passive:true});if(typeof ResizeObserver!=='undefined'){const ro=new ResizeObserver(()=>fade(t));ro.observe(t)} t.addEventListener('click',e=>{if(!t.classList.contains('nx76-demo-tabs')&&!matchMedia('(max-width:799px)').matches)return;const b=e.target.closest('button');if(!b)return;const br=b.getBoundingClientRect(),tr=t.getBoundingClientRect();if(br.right>tr.right-15)t.scrollBy({left:br.right-tr.right+18,behavior:'smooth'});else if(br.left<tr.left+15)t.scrollBy({left:br.left-tr.left-18,behavior:'smooth'})})}fade(t)}
+  for(const t of page.querySelectorAll('.nx76-demo-tabs,.nx78-journey,.ar81-time')){if(!initialized.has(t)){initialized.add(t);t.addEventListener('scroll',()=>fade(t),{passive:true});if(typeof ResizeObserver!=='undefined'){const ro=new ResizeObserver(()=>fade(t));ro.observe(t)} t.addEventListener('click',e=>{if(!t.classList.contains('nx76-demo-tabs')&&!matchMedia('(max-width:799px), (max-height:539px)').matches)return;const b=e.target.closest('button');if(!b)return;const br=b.getBoundingClientRect(),tr=t.getBoundingClientRect();if(br.right>tr.right-15)t.scrollBy({left:br.right-tr.right+18,behavior:'smooth'});else if(br.left<tr.left+15)t.scrollBy({left:br.left-tr.left-18,behavior:'smooth'})})}fade(t)}
   update();
  }
  const old=enhanceDetail;enhanceDetail=function(p){old(p);patch()};

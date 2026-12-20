@@ -1,6 +1,6 @@
 (()=>{
  const detail=document.querySelector('#detail'),header=document.querySelector('#home>header');
- const mobile=matchMedia('(max-width:799px)');
+ const mobile=matchMedia('(max-width:799px), (max-height:539px)');
  let bar=null,page=null,timer=0,drag=null,activeProject=null;
  const clamp=(x,min,max)=>Math.max(min,Math.min(max,x));
  function project(){return !detail.hidden&&document.body.classList.contains('case-open')&&detail.dataset.v41project?detail.dataset.v41project:null}

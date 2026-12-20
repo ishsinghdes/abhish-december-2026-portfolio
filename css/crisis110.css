@@ -1,0 +1,37 @@
+#detail .tc84-panel .heading110{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#detail .tc84-panel .theme110{display:inline-flex;align-items:center;gap:8px;line-height:1.3;font-family:inherit;font-size:12px;font-weight:500;letter-spacing:0;min-height:38px;background:none;color:#eee;border:0;padding:0;cursor:pointer}
+.theme110 i{width:34px;height:20px;background:#52535b;border-radius:20px;display:flex;align-items:center;padding:3px;box-sizing:border-box}
+.theme110 i:after{content:'';width:14px;height:14px;background:white;border-radius:50%}
+.theme110[aria-checked=true] i{background:#93d5ff}
+.theme110[aria-checked=true] i:after{transform:translateX(14px);background:#061727}
+#detail .tc84-ui .tc84-photo{display:block;position:relative;overflow:hidden;aspect-ratio:235/72;height:auto!important;background:#152838;padding:0}
+#detail .tc84-ui .tc84-photo img{position:absolute;display:block;max-width:none!important;width:435%!important;height:auto!important;left:-319%;top:0;transform:translateY(-39.25%);margin:0;border-radius:0}
+#detail .tc84-ui .tc84-badge.emergency{background:#960022;color:white}
+#detail .tc84-ui .tc84-badge.critical{background:#cf2536;color:white}
+#detail .tc84-ui .tc84-badge.severe{background:#ff6543;color:#32110b}
+#detail .tc84-ui .tc84-badge.regular{background:#aadcc5;color:#0b402f}
+#detail .tc84-ui .tc84-badge.common{background:#cbd9e7;color:#24384d}
+#detail .tc84-status-list .tc84-badge{font-size:11px;padding:5px 9px}
+#detail .tc84-ui .tc84-status-list{gap:4px}
+#detail .tc84-ui .tc84-status-list button{padding:4px}
+#detail .tc84-ui .tc84-appbody .tc84-chips{flex-wrap:wrap}
+#detail .casePage.crisisNight .tc84-panel{--tcs-blue:#91ceff;--tcs-active:#94d4ff;--tcs-unread:#142e46;--tcs-text:#e4effa;--tcs-muted:#acbfd2;--tcs-border:#31475c;--tcs-surface:#112131}
+#detail[data-v41project="crisis"] .crisisNight.crisisNight .tc84-panel .tc84-ui{color-scheme:dark!important;color:#e4effa;background-color:#070e17}
+#detail[data-v41project="crisis"] .crisisNight.crisisNight .tc84-ui :is(.tc84-task,.tc84-news,.tc84-contact,.tc84-team,.tc84-utility,.tc84-tabs button,.tc84-chips button,.tc84-search,.tc84-status-list button,.tc84-nav,.tc84-nav button,.tc84-notice,.tc84-sheet,.tc84-drawer,.tc84-drawer button,.tc84-quick button,.tc84-phone,.tc84-btn.secondary){background:#112131!important;border-color:#30475d!important;color:#deedfb!important}
+#detail[data-v41project="crisis"] .crisisNight.crisisNight .tc84-ui :is(.tc84-facilities,.tc84-selection-count,.tc84-selectrow,.tc84-choice,.tc84-property,.tc84-overlay-copy p,.tc84-taskbody strong,.tc84-news-title,.tc84-subhead,.tc84-article,.tc84-article strong,.tc84-article p,.tc84-notice strong,.tc84-choice label,.tc84-sheet strong,.tc84-quick button span,.tc84-property span,.tc84-recipients label,.tc84-contact strong,.tc84-team strong,.tc84-utility strong){color:#ecf5ff!important}
+#detail[data-v41project="crisis"] .crisisNight.crisisNight .tc84-panel .tc84-ui :is(.tc84-spec,.tc84-overlay-copy)>h4,#detail[data-v41project="crisis"] .crisisNight.crisisNight .tc84-ui :is(.tc84-category,.tc84-lib-reset,.tc84-btn.text,.tc84-tasktop,.tc84-icon,.tc84-quick svg){color:#99d7ff!important}
+#detail[data-v41project="crisis"] .crisisNight.crisisNight .tc84-ui :is(.tc84-meta,.tc84-newsmeta,small,.tc84-props p,.tc84-notice span,.tc84-segments button,.tc84-card-picker button){color:#bbcde1!important}
+#detail[data-v41project="crisis"] .crisisNight.crisisNight .tc84-ui :is(.tc84-notice.unread,.tc84-task.pressed,.tc84-appbar,.tc84-featureopen){background:#153657!important;color:white!important}
+#detail[data-v41project="crisis"] .crisisNight.crisisNight .tc84-ui :is(.tc84-btn:not(.secondary,.text,.disabled),.tc84-pager button[aria-pressed=true],.tc84-card-picker button[aria-pressed=true],.tc84-segments button[aria-pressed=true]){background:#99d7ff!important;color:#071a2b!important}
+#detail[data-v41project="crisis"] .crisisNight.crisisNight .tc84-ui :is(.tc84-status-list,.tc84-chips,.tc84-nav,.tc84-tabs) button[aria-pressed=true]{background:#193955!important;border-color:#99d7ff!important;color:#ace0ff!important}
+#detail[data-v41project="crisis"] .crisisNight.crisisNight .tc84-ui .tc84-btn.disabled{background:#243242;color:#9aacbe;border-color:transparent}
+#detail[data-v41project="crisis"] .crisisNight.crisisNight .tc84-panel .tc84-ui input{color-scheme:dark!important;accent-color:#99d7ff!important}
+#detail[data-v41project="crisis"] .crisisNight.crisisNight .tc84-ui .tc84-news{padding:10px;border-radius:9px;margin-bottom:6px}
+#detail[data-v41project="crisis"] .crisisNight.crisisNight .tc84-ui .tc84-search::placeholder{color:#bac9d9}
+#detail[data-v41project="crisis"] .crisisNight.crisisNight [data-tc84] .tc84-categories button[aria-pressed=true]{background:#99d7ff!important;color:#071a2b!important;border-color:#99d7ff!important}
+#detail[data-v41project="crisis"] .crisisNight .tc84-ui .tc84-avatar{background:#204463!important;color:#d2edff!important}
+#detail[data-v41project="crisis"] .crisisNight .tc84-ui .tc84-recipients label{border-color:#344c62!important}
+#detail[data-v41project="crisis"] .crisisNight .tc84-ui .tc84-appbar :is(strong,button,svg){color:#fff!important}
+#detail .crisisNight .tc84-phone:has(.tc84-sheet) .tc84-scrim{background:linear-gradient(transparent 52px,#050d18aa 52px)}
+#detail .crisisNight .tc84-phone .tc84-sheet{max-height:calc(100% - 52px);box-sizing:border-box;box-shadow:none}
+#detail .crisisNight .tc84-overlay-demo .tc84-phone{height:410px}

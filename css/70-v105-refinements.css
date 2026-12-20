@@ -30,5 +30,5 @@
 #detail[data-v41project="crisis"] [data-tc84="library"] .tc84-ui .tc84-nav button{min-width:0!important;overflow-wrap:anywhere;white-space:normal}
 /* Non-sequential research panels only need a rule, not a progress marker. */
 #detail .nx77-group>.nx75-panel+.nx75-panel::before{content:none!important;display:none!important}
-@media(min-width:800px){#detail[data-v41project="nexa"] .nx77-group>.nx75-panel+.nx75-panel{padding-left:14px!important;margin-left:14px!important}}
-@media(max-width:799px){#detail[data-v41project="nexa"] .nx77-group>.nx75-panel+.nx75-panel{padding-top:12px!important;margin-top:12px!important}#detail .nx77-research-group .v98-research-open{min-height:94px;gap:12px}}
+@media(min-width:800px) and (min-height:540px){#detail[data-v41project="nexa"] .nx77-group>.nx75-panel+.nx75-panel{padding-left:14px!important;margin-left:14px!important}}
+@media(max-width:799px), (max-height:539px){#detail[data-v41project="nexa"] .nx77-group>.nx75-panel+.nx75-panel{padding-top:12px!important;margin-top:12px!important}#detail .nx77-research-group .v98-research-open{min-height:94px;gap:12px}}

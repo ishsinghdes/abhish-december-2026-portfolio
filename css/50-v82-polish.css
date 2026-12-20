@@ -59,12 +59,12 @@
 #detail[data-v41project="nexa"] .nx75-wirehead :is(b,span){color:white!important}
 #detail[data-v41project="nexa"] .nx75-wirenav{grid-template-columns:repeat(6,minmax(0,1fr))}
 #detail[data-v41project="nexa"] .nx75-canvas-inner.mobile.wire .nx75-wirenav{grid-template-columns:repeat(3,minmax(0,1fr))}
-@media(min-width:800px){
+@media(min-width:800px) and (min-height:540px){
  #detail[data-v41project="arena"] .ar82-impact.v36panel{width:clamp(430px,43vw,630px)!important;max-height:var(--v36height)!important;overflow-y:auto;height:auto!important;align-self:flex-start!important}
  #detail[data-v41project="arena"] .v36desktop .ar81-panel{scrollbar-color:#55586a transparent;overscroll-behavior-y:contain}
  #detail[data-v41project="nexa"] .v36desktop [data-nx-panel="journey"] .nx75-journey-detail{height:136px;min-height:136px}
 }
-@media(max-width:799px){
+@media(max-width:799px), (max-height:539px){
  #detail[data-v41project="nexa"] .nx76-step-detail:not(:empty){display:grid!important;grid-template-rows:repeat(3, 82px);align-items:stretch}
  #detail[data-v41project="nexa"] [data-nx-panel="journey"] .nx76-step-detail>div{min-height:82px;box-sizing:border-box}
  #detail .ar82-wire-nav{grid-template-columns:repeat(4,minmax(0,1fr))}

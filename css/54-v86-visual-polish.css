@@ -32,6 +32,6 @@
 #detail[data-v41project="crisis"] .tc84-panel h4,#detail[data-v41project="nexa"] .nx75-panel h4,#detail[data-v41project="arena"] .ar81-panel h4{font-weight:400!important}
 #detail:is([data-v41project="crisis"],[data-v41project="nexa"],[data-v41project="arena"]) .v36panel h4:not(:first-child){font-weight:400!important}
 #detail :is(.tc84-panel,.nx75-panel,.ar81-panel) > :is(h2,h3):first-child{font-weight:700!important}
-@media(min-width:800px){#detail .v86-icon-area{min-width:0}#detail .tc84-found-bottom{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}}
-@media(max-width:799px){#detail .v86-scope{gap:17px 8px}#detail .v86-scope li{font-size:12px}#detail .v86-icon-grid{grid-template-columns:repeat(6,minmax(0,1fr))!important}#detail .v86-icon-grid [data-v86-icon] svg{width:23px!important;height:23px!important}}
+@media(min-width:800px) and (min-height:540px){#detail .v86-icon-area{min-width:0}#detail .tc84-found-bottom{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}}
+@media(max-width:799px), (max-height:539px){#detail .v86-scope{gap:17px 8px}#detail .v86-scope li{font-size:12px}#detail .v86-icon-grid{grid-template-columns:repeat(6,minmax(0,1fr))!important}#detail .v86-icon-grid [data-v86-icon] svg{width:23px!important;height:23px!important}}
 @media(prefers-reduced-motion:reduce){#detail .v86-icon-grid{transition:none}}

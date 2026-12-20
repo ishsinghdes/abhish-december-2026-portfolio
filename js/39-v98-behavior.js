@@ -1,17 +1,13 @@
 
 function v98Research(page){
- const motion=!matchMedia('(prefers-reduced-motion: reduce)').matches;
- for(const panel of page.querySelectorAll('.nx77-research-group>.nx75-panel, [data-nx-panel="architecture"]')){
-  if(panel.querySelector('.v98-research-open'))continue;
-  const title=panel.querySelector('h3').textContent;
-  const body=document.createElement('div');body.className='v98-research-body';body.id='v98-study-'+panel.dataset.nxPanel;
-  body.append(...panel.childNodes);body.hidden=true;
-  const open=document.createElement('button');open.className='v98-research-open';open.type='button';open.setAttribute('aria-expanded','false');open.setAttribute('aria-controls',body.id);
-  const heading=document.createElement('strong');heading.textContent=title;open.append(heading);const chip=document.createElement('span');chip.className='v105-chevron';chip.setAttribute('aria-hidden','true');open.setAttribute('aria-label','Expand '+title);open.append(chip);
-  const close=document.createElement('button');close.type='button';close.className='v98-research-close';close.setAttribute('aria-label','Collapse '+title);close.innerHTML='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 8l4-4 4 4"/></svg>';close.hidden=true;
-  panel.append(open,body,close);
-  function toggle(on,e){open.hidden=on;body.hidden=!on;close.hidden=!on;open.setAttribute('aria-expanded',String(on));if(motion)(on?body:open).animate([{opacity:0,transform:'translateY(4px)'},{opacity:1,transform:'translateY(0)'}],{duration:220,easing:'ease-out'});if(e?.detail===0)(on?close:open).focus({preventScroll:true})}
-  open.onclick=e=>toggle(true,e);close.onclick=e=>toggle(false,e);
+ const group=page.querySelector('.nx-research');
+ for(const panel of [...group.children]){
+  const heading=panel.querySelector('h3'),item=document.createElement('details'),summary=document.createElement('summary');
+  item.name='nexa-research';summary.textContent=heading.textContent;heading.remove();
+  panel.replaceWith(item);item.append(summary,panel);panel.tabIndex=0;panel.setAttribute('aria-label',summary.textContent);
+  item.addEventListener('toggle',()=>{
+   if(item.open){for(const other of group.children)if(other!==item)other.open=false;panel.scrollTop=0}
+  });
  }
  const arche=page.querySelector('[data-nx-panel="archetypes"]');if(!arche)return;
  const detail=arche.querySelector('.nx75-buyer-detail'),tabs=arche.querySelector('.nx79-portrait-tabs');

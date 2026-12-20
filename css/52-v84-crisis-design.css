@@ -219,13 +219,13 @@
 #detail .tc84-scale-note{color:#ffead1;font-size:13px;min-height:35px}
 #detail .tc84-scale-note strong{color:#f5ad9b;font-size:23px}
 #detail .tc84-scale-note span{font-size:11px;color:#aaa09a}
-@media(min-width:800px){
+@media(min-width:800px) and (min-height:540px){
  #detail[data-v41project="crisis"] .tc84-page.v36desktop .tc84-panel{width:clamp(540px,56vw,780px)!important;max-height:calc(100dvh - 190px);overflow:auto;scrollbar-width:thin;overscroll-behavior-y:contain;justify-content:flex-start!important;align-self:flex-start!important;box-shadow:none;transform:none!important;opacity:1!important}
  #detail[data-v41project="crisis"] .tc84-page.v36desktop [data-tc84="library"]{width:clamp(680px,69vw,970px)!important}
  #detail[data-v41project="crisis"] .tc84-page.v36desktop [data-tc84="scale"]{width:clamp(365px,38vw,530px)!important}
  #detail[data-v41project="crisis"] .tc84-page.v36desktop [data-tc84="product"]{width:clamp(620px,60vw,850px)!important}
 }
-@media(max-width:799px){
+@media(max-width:799px), (max-height:539px){
  #detail[data-v41project="crisis"] .tc84-panel{padding:16px;margin:0 0 12px;gap:12px;width:100%;max-width:100%;overflow:hidden}
  #detail .tc84-found-grid,#detail .tc84-found-bottom{grid-template-columns:1fr;gap:16px}
  #detail .tc84-swatches{grid-template-columns:repeat(4,1fr)}
@@ -254,8 +254,8 @@
 }
 @media(prefers-reduced-motion:reduce){#detail .tc84-panel *{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
-@font-face{font-family:TC84Roboto;src:url(../assets/v105-d1f9d554f7cf7b64.woff) format("woff");font-weight:400;font-display:swap}
-@font-face{font-family:TC84Roboto;src:url(../assets/v105-271dbcde33a84741.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:TC84Roboto;src:url(assets/v105-d1f9d554f7cf7b64.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:TC84Roboto;src:url(assets/v105-271dbcde33a84741.woff) format("woff");font-weight:700;font-display:swap}
 #detail .tc84-ui,#detail .tc84-types button span{font-family:TC84Roboto,Roboto,Arial,sans-serif!important}
 #detail .tc84-featureopen .tc84-photo{height:auto;aspect-ratio:235/75}
 #detail .tc84-featureopen{min-height:0!important}

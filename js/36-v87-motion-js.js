@@ -1,6 +1,6 @@
 (()=>{
 const detail=document.querySelector('#detail');if(!detail)return;
-const reduce=matchMedia('(prefers-reduced-motion: reduce)'),desktop=matchMedia('(min-width:800px)');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)'),desktop=matchMedia('(min-width:800px) and (min-height:540px)');
 const page=()=>detail.querySelector('.casePage'),isDesk=()=>!detail.hidden&&desktop.matches&&page()?.classList.contains('v36desktop');
 const max=()=>Math.max(0,detail.scrollWidth-detail.clientWidth),clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
 window.v87ScrollIntent=()=>{};window.v87CancelSettle=()=>{};
