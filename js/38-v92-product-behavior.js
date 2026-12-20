@@ -18,6 +18,22 @@ function close(){
  };
  if(reducedMotion())finish();else setTimeout(finish,340);
 }
+// Aspatal uses hash routing on its original site. A srcdoc frame inherits the
+// portfolio URL as its base, so a hash link can leave the embedded app entirely.
+// Keep routing inside its existing workspace renderer in embedded previews.
+function v106PreviewHTML(id,html){
+ if(id!=='aspatal')return html;
+ const routeListener="window.addEventListener('hashchange', () => navigateWorkspace(location.hash.slice(1)));";
+ if(!html.includes(routeListener)||!html.includes('location.hash=b.dataset.go;')||!html.includes("history.replaceState(null,'','#overview');"))throw new Error('Aspatal preview router changed');
+ return html.replace('location.hash=b.dataset.go;','navigateWorkspace(b.dataset.go);')
+ .replace("history.replaceState(null,'','#overview');",'/* embedded preview: the workspace is already reset to overview */')
+ .replace(routeListener,`document.addEventListener('click',e=>{
+  const link=e.target.closest('a[href^="#"]');if(!link)return;
+  const route=link.getAttribute('href').slice(1);
+  if(routes.includes(route)){e.preventDefault();navigateWorkspace(route);}
+  else if(route==='main'){e.preventDefault();const main=document.getElementById('main');main.focus({preventScroll:true});main.scrollIntoView({block:'start'});}
+ },true);`);
+}
 async function launch(trigger){
  const id=active();if(!ids.has(id)||dlg)return;const [name,url]=info[id];
  previous={top:detail.scrollTop,left:detail.scrollLeft,focus:trigger,id};
@@ -52,7 +68,7 @@ async function launch(trigger){
    await delay(reducedMotion()?0:270);
    if(dlg===modal&&modal.dataset.motion==='ready')status.hidden=true;
   },{once:true});
-  frame.srcdoc=html;shell.prepend(frame);
+  frame.srcdoc=v106PreviewHTML(id,html);shell.prepend(frame);
  }catch(err){if(dlg===modal&&modal.dataset.motion!=='closing'){modal.dataset.motion='error';status.textContent='The local preview could not open. Use Open website to view the product.';controls.querySelector('a').hidden=false;}console.warn('Product preview:',err);}
 }
 document.addEventListener('click',e=>{if(!ids.has(active())||!e.target.closest('#detail'))return;const trigger=e.target.closest('.v92-launch,.caseDock [data-part="2"]');if(!trigger)return;e.preventDefault();e.stopImmediatePropagation();launch(trigger)},true);
