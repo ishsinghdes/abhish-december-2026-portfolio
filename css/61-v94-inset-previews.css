@@ -16,8 +16,8 @@
 #v92-live-dialog[data-product="money"]{--v94-close-bg:#d7f32b;--v94-close-ink:#153b23}
 #v92-live-dialog[data-product="aspatal"]{--v94-close-bg:#087c64;--v94-close-ink:#fff6e2}
 #v92-live-dialog[data-product="car"]{--v94-close-bg:#ffe45a;--v94-close-ink:#20146e}
-#detail:is([data-v41project="money"],[data-v41project="aspatal"],[data-v41project="car"]) :is(.caseMore,.projectLinks){display:none!important;pointer-events:none!important}
-@media(max-width:799px){
+#detail:is([data-v41project="money"],[data-v41project="aspatal"],[data-v41project="car"],[data-v41project="bharat"]) :is(.caseMore,.projectLinks){display:none!important;pointer-events:none!important}
+@media(max-width:799px), (max-height:539px){
  #v92-live-dialog{--v94-inset:clamp(9px,2.6vw,18px);--v94-radius:clamp(16px,4.5vw,24px)}
  #v92-live-dialog[open]{padding:calc(var(--v94-inset) + env(safe-area-inset-top)) var(--v94-inset) 0!important}
  #v92-live-dialog .v92-live-controls{min-height:60px;padding:8px 0 calc(8px + env(safe-area-inset-bottom))}

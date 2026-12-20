@@ -1,6 +1,6 @@
 /* V80 — shared, activity-revealed case-study scrubber. */
 #detail .v80-scrub{display:none}
-@media(max-width:799px){
+@media(max-width:799px), (max-height:539px){
  #detail[data-v41project] .v80-scrub{
    position:fixed;z-index:76;top:max(70px,env(safe-area-inset-top));bottom:100px;
    right:0;width:32px;display:block;touch-action:none;cursor:ns-resize;

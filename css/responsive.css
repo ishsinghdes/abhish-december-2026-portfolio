@@ -1,0 +1,16 @@
+/* Allow wide slides to fit between the viewport edges on portrait tablets. */
+@media(min-width:800px) and (min-height:540px) {
+  #detail:is([data-v41project="bajaj"],[data-v41project="telecom"]) .casePage.v36desktop {
+    --v36height:min(50vw,clamp(255px,calc((100dvh - 225px)*.85),536px));
+  }
+}
+@media(max-height:539px) and (min-width:600px) {
+  #detail .casePage:not(.v36desktop) .caseInner {
+    max-width:680px;
+    margin-inline:auto;
+  }
+}
+#detail :is(button,a,summary,[tabindex]):focus-visible {
+  outline:2px solid currentColor;
+  outline-offset:3px;
+}

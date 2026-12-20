@@ -22,5 +22,5 @@
 #detail .v101-audit-teaser strong{font-weight:650;font-size:clamp(65px,8vw,100px);line-height:1;color:#aebaff;letter-spacing:-.06em}
 #detail .v101-audit-teaser span{color:#ccc;font-size:14px}
 #detail .v101-audit-teaser[hidden],#detail [data-ar81="audit"]>[hidden]{display:none!important}
-@media(min-width:800px){#detail[data-v41project="nexa"] .nx75-page.v36desktop .nx75-panel[data-nx-panel="architecture"]:has(.v98-research-open:not([hidden])){width:clamp(310px,32vw,460px)!important;flex-basis:auto!important}}
-@media(max-width:799px){#detail [data-nx-panel="architecture"] .v98-research-open{min-height:145px}}
+@media(min-width:800px) and (min-height:540px){#detail[data-v41project="nexa"] .nx75-page.v36desktop .nx75-panel[data-nx-panel="architecture"]:has(.v98-research-open:not([hidden])){width:clamp(310px,32vw,460px)!important;flex-basis:auto!important}}
+@media(max-width:799px), (max-height:539px){#detail [data-nx-panel="architecture"] .v98-research-open{min-height:145px}}

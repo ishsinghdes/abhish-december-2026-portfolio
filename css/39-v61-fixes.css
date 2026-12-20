@@ -13,4 +13,4 @@
 
 #meDashboard .meNative:hover,#meDashboard .meNative:focus-within{border:0!important;outline:0!important;box-shadow:none!important}
 #menuLinks>details>.v61accordionBody{overflow:hidden;display:block;min-height:0;box-sizing:border-box}
-@media(max-width:799px){#detail .caseStats.v61crisisStats .metricTile strong{font-size:21px!important}#detail .caseStats.v61crisisStats .metricTile span{font-size:11px!important}}
+@media(max-width:799px), (max-height:539px){#detail .caseStats.v61crisisStats .metricTile strong{font-size:21px!important}#detail .caseStats.v61crisisStats .metricTile span{font-size:11px!important}}

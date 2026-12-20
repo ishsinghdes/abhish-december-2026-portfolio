@@ -1,6 +1,6 @@
 
 .casePage .v32timeline > article .stageLabel{display:flex;align-items:baseline;gap:8px;margin:0 0 8px}.casePage .stageLabel h4,.casePage .stageLabel small{margin:0!important}.casePage .stageLabel small{color:var(--case-accent);font-size:12px;font-weight:700}.casePage .v32timeline>article:before{box-sizing:border-box!important}
-@media(min-width:800px){
+@media(min-width:800px) and (min-height:540px){
 #detail .casePage .casePanel.v34research{width:clamp(980px,92vw,1450px)!important;flex:0 0 clamp(980px,92vw,1450px)!important;display:flex!important;overflow:visible!important;padding:20px!important;gap:12px!important;justify-content:flex-start!important}
 #detail .v34research .v32timeline{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-auto-flow:column!important;gap:20px!important;flex:1 1 auto!important;width:100%!important;height:auto!important;padding:25px 0 0!important;margin:0!important;overflow:visible!important;align-items:start!important}
 #detail .v34research .v32timeline>article{display:flex!important;flex-direction:column!important;align-items:stretch!important;width:auto!important;min-width:0!important;max-width:none!important;flex:none!important;padding:0!important;gap:4px!important;overflow:visible!important}

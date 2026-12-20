@@ -12,8 +12,8 @@
 #detail .v102-icon-body{position:relative}
 #detail .v102-icon-body .v86-icon-heading{padding-right:26px}
 #detail .v102-icon-body>.v98-research-close{color:#f5ad9b!important;top:0!important;right:0!important}
-@media(min-width:800px){
+@media(min-width:800px) and (min-height:540px){
  #detail[data-v41project="arena"] .v36desktop [data-ar81="ia"].v102-disclosure:has(.v98-research-open:not([hidden])),
  #detail[data-v41project="crisis"] .v36desktop [data-tc84="ia"].v102-disclosure:has(.v98-research-open:not([hidden])){width:clamp(310px,32vw,460px)!important;flex-basis:auto!important}
 }
-@media(max-width:799px){#detail .v102-disclosure>.v98-research-open{min-height:135px}}
+@media(max-width:799px), (max-height:539px){#detail .v102-disclosure>.v98-research-open{min-height:135px}}

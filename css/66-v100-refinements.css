@@ -9,7 +9,7 @@
 #detail .v98-research-body>h3{padding-right:33px!important}
 #detail .v98-research-close svg{width:14px!important;height:14px!important}
 #detail .nx77-research-group>.nx75-panel:has(.v98-research-close:not([hidden])){position:relative}
-@media(max-width:799px){
+@media(max-width:799px), (max-height:539px){
  #detail .nx77-research-group .nx75-panel+.nx75-panel .v98-research-close{top:15px!important}
  #detail .nx75-stage.v100-pending>:not(.nx75-dot){opacity:0!important;visibility:hidden!important;pointer-events:none!important}
  #detail .nx75-stage.v100-revealed>:not(.nx75-dot){animation:v100ResearchReveal .55s cubic-bezier(.2,.65,.3,1) both}

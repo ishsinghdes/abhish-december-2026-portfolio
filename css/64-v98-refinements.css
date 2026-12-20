@@ -38,13 +38,13 @@
 .card[data-id="contact"]:hover .cardArt,.card[data-id="contact"]:active .cardArt{animation:v98jiggle .42s ease-out both}
 @keyframes v98shine{from{background-position:130% 0}to{background-position:-90% 0}}
 @keyframes v98jiggle{0%,100%{transform:rotate(0)}30%{transform:rotate(-.8deg) scale(1.012)}65%{transform:rotate(.65deg) scale(1.01)}}
-@media(min-width:800px){
+@media(min-width:800px) and (min-height:540px){
 #detail[data-v41project="nexa"] .nx75-page.v36desktop .v36row>.nx77-research-group{grid-template-rows:minmax(0,1fr)!important;align-content:stretch!important}
 #detail[data-v41project="nexa"] .nx77-research-group>.nx75-panel{height:100%!important}
 #detail[data-v41project="nexa"] .nx77-research-group>.nx75-panel:has(.v98-research-open:not([hidden])){justify-content:center!important}
 #detail[data-v41project="nexa"] .nx77-research-group .v98-research-body{overflow-y:auto;scrollbar-width:thin;max-height:100%;padding-right:3px}
 }
-@media(max-width:799px){
+@media(max-width:799px), (max-height:539px){
 #detail .v98-research-open{min-height:110px}
 #detail .v98-research-body{padding:2px 0 8px}
 #detail .nx77-research-group .nx75-panel+.nx75-panel{margin-top:15px!important;padding-top:15px!important}

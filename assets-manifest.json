@@ -480,6 +480,11 @@
     "sha256": "bd1abf51ea146df5c31d9928feeb5c10aea40e621b0a4f0dc8e00ca7937e6086"
   },
   {
+    "path": "assets/nexa-stripes.webp",
+    "bytes": 79620,
+    "sha256": "55c9966d50725e5fff3c47fe47c8087f29ae1d0cf21fa7ae30a0c707d635aca8"
+  },
+  {
     "path": "assets/nexa-study-activities.webp",
     "bytes": 95064,
     "sha256": "cf2f13c661fe28e21058c9bd7be7ae1365646d1e81f6a1a909ee55c13253dc04"
