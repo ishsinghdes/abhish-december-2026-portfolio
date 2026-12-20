@@ -1,0 +1,37 @@
+/* V86 — calmer noninteractive information, faithful icon specimens and typography hierarchy. */
+#detail .v86-scope{list-style:none;padding:0!important;margin:8px 0 0!important;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 8px}
+#detail .v86-scope li{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:flex-start;gap:8px;color:#fff;line-height:1.25;font-weight:400;font-size:clamp(11px,1.15vw,14px);padding:5px 0!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;min-width:0}
+#detail .v86-scope li:not(:nth-child(3n)):after{content:'';position:absolute;top:19px;left:calc(50% + 22px);width:calc(100% - 35px);height:1px;background:linear-gradient(90deg,#ffffff15,#ffffff55,#ffffff15)}
+#detail .v86-scope .v86-stage-icon{display:grid;place-items:center;color:#fff;width:29px;height:29px}
+#detail .v86-scope .nx75-icon{width:24px;height:24px;stroke-width:1.5}
+#detail .nx75-icongrid{grid-template-columns:repeat(6,minmax(0,1fr));gap:11px 8px;padding:12px 0}
+#detail .nx75-icongrid>span{display:grid;place-items:center;min-width:0;min-height:24px;color:var(--ink,#fff)}
+#detail .nx75-icongrid .nx75-icon{width:23px;height:23px;stroke-width:1.45}
+#detail[data-v41project="crisis"] .v86-research-group{display:flex;flex-direction:column;gap:0;min-width:0;color:#fff}
+#detail[data-v41project="crisis"] .v86-research-group>section{padding:17px 0!important;display:grid;gap:9px;border-bottom:1px solid #ffffff24;background:none!important;min-width:0}
+#detail[data-v41project="crisis"] .v86-research-group>section:first-child{padding-top:0!important}
+#detail[data-v41project="crisis"] .v86-research-group>section:last-child{padding-bottom:0!important;border-bottom:0}
+#detail[data-v41project="crisis"] .v86-research-group :is(h3,h4,p){margin:0!important;line-height:1.42!important;color:#fff!important}
+#detail[data-v41project="crisis"] .v86-research-group h3{font-weight:700!important;line-height:1.2!important}
+#detail[data-v41project="crisis"] .v86-research-group h4{font-weight:400!important;font-size:16px!important}
+#detail[data-v41project="crisis"] .v86-research-group p{font-size:13px!important;color:#f2dce1!important}
+#detail[data-v41project="crisis"] .v36panel:has(>.v86-research-group){width:clamp(340px,39vw,550px)!important;max-height:var(--v36height,640px);overflow:auto!important;align-self:start}
+#detail[data-v41project="crisis"] .chapterContent>.v86-research-group{padding:20px;background:#65162b;border:1px solid #ffffff24;border-radius:14px;margin-bottom:14px}
+#detail .v86-icon-heading{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+#detail .v86-icon-heading h4{margin:0!important}
+#detail .v86-icon-switches{display:flex;gap:5px;flex-wrap:wrap}
+#detail .v86-icon-switches button{border:1px solid #ffffff25!important;border-radius:20px!important;display:inline-flex;align-items:center;gap:0;padding:2px!important;font-size:9px!important;line-height:1.2;background:#19191c!important;color:#aaa!important}
+#detail .v86-icon-switches button span{padding:5px 6px;border-radius:16px;white-space:nowrap}
+#detail .v86-icon-switches button[aria-pressed=false] span:first-child,#detail .v86-icon-switches button[aria-pressed=true] span:last-child{background:#f5ad9b;color:#301918}
+#detail .v86-icon-grid{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:9px 5px!important;padding:12px 7px;border-radius:9px;background:#1d202c;color:#ccd5ff!important;transition:background-color .2s,color .2s}
+#detail .v86-icon-grid[data-theme=light]{background:#f6f7fb;color:#2d3d80!important}
+#detail .v86-icon-grid [data-v86-icon]{display:grid;place-items:center;padding:3px!important;border:0!important;background:transparent!important;color:inherit!important;min-height:29px;min-width:0;border-radius:5px!important;cursor:default}
+#detail .v86-icon-grid[data-motion=true] [data-v86-icon]{cursor:pointer}
+#detail .v86-icon-grid [data-v86-icon] svg{width:24px!important;height:24px!important;stroke-width:1.4;overflow:visible}
+#detail .v86-icon-grid[data-motion=true] [data-v86-icon]:is(:hover,:focus-visible){background:#88888820!important}
+#detail[data-v41project="crisis"] .tc84-panel h4,#detail[data-v41project="nexa"] .nx75-panel h4,#detail[data-v41project="arena"] .ar81-panel h4{font-weight:400!important}
+#detail:is([data-v41project="crisis"],[data-v41project="nexa"],[data-v41project="arena"]) .v36panel h4:not(:first-child){font-weight:400!important}
+#detail :is(.tc84-panel,.nx75-panel,.ar81-panel) > :is(h2,h3):first-child{font-weight:700!important}
+@media(min-width:800px){#detail .v86-icon-area{min-width:0}#detail .tc84-found-bottom{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}}
+@media(max-width:799px){#detail .v86-scope{gap:17px 8px}#detail .v86-scope li{font-size:12px}#detail .v86-icon-grid{grid-template-columns:repeat(6,minmax(0,1fr))!important}#detail .v86-icon-grid [data-v86-icon] svg{width:23px!important;height:23px!important}}
+@media(prefers-reduced-motion:reduce){#detail .v86-icon-grid{transition:none}}

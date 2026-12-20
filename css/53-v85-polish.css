@@ -1,0 +1,86 @@
+/* V85: consistent case study chrome and layout — no landing changes */
+#detail .nx75-progress,#detail .ar81-progress,#detail .nx79-scrub{display:none!important}
+#detail .v85-desktop-progress{position:fixed;z-index:74;top:0;left:0;right:0;height:3px;background:#ffffff20;pointer-events:none}
+#detail .v85-desktop-progress i{display:block;width:var(--read,0%);height:100%;background:var(--case-accent,#f5ad9b);transition:width 80ms linear}
+@media(max-width:799px){#detail .v85-desktop-progress{display:none!important}}
+/* Tiny visual indicators; keep a larger hit target for touch and keyboard. */
+#detail[data-v41project="arena"] .ar81-dots,
+#detail[data-v41project="nexa"] :is(.nx76-gallery-dots,.nx79-interview-dots){gap:2px!important;align-items:center!important;min-height:22px}
+#detail[data-v41project="arena"] .ar81-dots button,
+#detail[data-v41project="nexa"] :is(.nx76-gallery-dots,.nx79-interview-dots) button{position:relative!important;width:15px!important;height:22px!important;border:0!important;background:transparent!important;border-radius:4px!important;padding:0!important;min-width:0!important;min-height:0!important;flex:none!important}
+#detail[data-v41project="arena"] .ar81-dots button::after,
+#detail[data-v41project="nexa"] :is(.nx76-gallery-dots,.nx79-interview-dots) button::after{content:"";position:absolute;left:50%;top:50%;width:5px;height:5px;border-radius:9px;background:#686a73;transform:translate(-50%,-50%)}
+#detail[data-v41project="arena"] .ar81-dots button[aria-pressed=true],
+#detail[data-v41project="nexa"] :is(.nx76-gallery-dots,.nx79-interview-dots) button[aria-pressed=true]{width:19px!important;background:transparent!important}
+#detail[data-v41project="arena"] .ar81-dots button[aria-pressed=true]::after{width:13px;background:#a0aeff}
+#detail[data-v41project="nexa"] :is(.nx76-gallery-dots,.nx79-interview-dots) button[aria-pressed=true]::after{width:13px;background:#d8fa32}
+#detail[data-v41project="arena"] .ar81-panel>*{flex-shrink:0;min-width:0}
+#detail[data-v41project="arena"] .ar81-value-desc{min-height:0!important;height:auto!important;align-content:start;display:flex;flex-direction:column;gap:6px}
+#detail[data-v41project="arena"] .ar81-value-desc>*{position:static!important;margin:0!important;line-height:1.4!important;overflow-wrap:normal}
+#detail[data-v41project="arena"] .ar81-value-desc>b{font-size:clamp(13px,1.16vw,17px);font-weight:650}
+#detail[data-v41project="arena"] [data-ar81="values"] .ar81-figure{margin-top:3px!important}
+#detail[data-v41project="arena"] .ar81-figure button{flex:none!important}
+#detail[data-v41project="arena"] .ar81-panel .ar81-figure img{height:auto!important;max-height:220px!important;object-fit:contain!important}
+#detail[data-v41project="arena"] .ar81-panel .ar81-figure{overflow:visible!important;flex:none!important}
+#detail[data-v41project="arena"] .ar81-panel .ar81-gallery{flex:none!important;min-height:0}
+#detail[data-v41project="arena"] [data-ar81="media"] .ar81-figure button{width:min(100%,calc((var(--v36height,500px) - 122px)*1.449275))!important;max-width:100%!important;aspect-ratio:1000/690;height:auto!important;margin:auto;overflow:hidden;border-radius:7px!important;background:#1b1b1b!important}
+#detail[data-v41project="arena"] [data-ar81="media"] .ar81-figure img{width:100%!important;height:100%!important;max-height:none!important;aspect-ratio:1000/690;object-fit:cover!important;object-position:center!important}
+#detail[data-v41project="arena"] [data-ar81="media"] .ar81-figure figcaption{min-height:18px}
+#detail[data-v41project="arena"] [data-ar81="media"] .ar81-gallery-image{width:100%;overflow:visible}
+#detail[data-v41project="nexa"] [data-nx-panel="gallery"] .nx76-slide .nx75-picture,#detail[data-v41project="nexa"] [data-nx-panel="gallery"] .nx76-slide video{aspect-ratio:1000/690;overflow:hidden}
+#detail[data-v41project="nexa"] [data-nx-panel="gallery"] .nx76-slide .nx75-picture img{width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:cover!important;object-position:center}
+#detail[data-v41project="arena"] .ar81-emi input[type="range"]{touch-action:pan-y!important;pointer-events:auto!important;cursor:ew-resize;appearance:none;-webkit-appearance:none;height:24px!important;min-height:24px;background:none!important;position:relative;z-index:2;margin:0!important}
+#detail[data-v41project="arena"] .ar81-emi input[type="range"]::-webkit-slider-runnable-track{height:5px;border-radius:99px;background:linear-gradient(90deg,#a0aeff 0 var(--fill,50%),#444 var(--fill,50%) 100%)}
+#detail[data-v41project="arena"] .ar81-emi input[type="range"]::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;height:17px;width:17px;border:0;border-radius:50%;background:#a0aeff;margin-top:-6px}
+#detail[data-v41project="arena"] .ar81-emi input[type="range"]::-moz-range-track{height:5px;background:#444;border-radius:99px}
+#detail[data-v41project="arena"] .ar81-emi input[type="range"]::-moz-range-thumb{height:17px;width:17px;border-radius:50%;background:#a0aeff;border:0}
+#detail .v85-fin-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:3px}
+#detail .v85-fin-summary>div{display:grid;gap:2px;font-size:11px}
+#detail .v85-fin-summary strong{font-size:12px;color:#fff;font-variant-numeric:tabular-nums}
+#detail .v85-fin-track{height:5px;display:flex;border-radius:99px;overflow:hidden;background:#363640}
+#detail .v85-fin-track i{height:100%;background:#a0aeff}
+#detail .v85-fin-track b{height:100%;background:#555fc1}
+#detail [data-fin-reset]{align-self:start;justify-self:start;border:0!important;background:transparent!important;padding:3px 0!important;color:#a0aeff!important;font-size:11px!important}
+#detail [data-ar81="finance"] .ar81-emi{gap:5px!important}
+#detail [data-ar81="finance"] .ar81-emi-value{font-size:clamp(27px,3.4vw,45px)!important;line-height:1.1}
+#detail .v85-matrix-legend{display:flex;gap:12px;align-items:center;flex-wrap:wrap;color:#c3c5cc;font-size:11px}
+#detail .v85-matrix-legend span,#detail .v85-matrix-detail div span{display:flex;align-items:center;gap:5px}
+#detail .v85-matrix-legend i,#detail .v85-matrix-detail i{width:7px;height:7px;border-radius:50%;background:var(--issue)}
+#detail .v85-matrix-scroll{overflow:auto;max-width:100%;scrollbar-width:thin;scrollbar-color:#55586a transparent;overscroll-behavior:contain;touch-action:pan-x pan-y;border:1px solid #ffffff15;border-radius:9px}
+#detail .v85-matrix{width:100%;min-width:510px;table-layout:fixed;border-collapse:separate;border-spacing:0;color:#f3f3f3;font-size:11px;text-align:center}
+#detail .v85-matrix :is(th,td){padding:4px 3px;border-bottom:1px solid #ffffff12;vertical-align:middle}
+#detail .v85-matrix thead th{position:sticky;top:0;background:#1a1b20;z-index:1}
+#detail .v85-matrix th:first-child{width:83px;text-align:left;padding-left:8px;position:sticky;left:0;z-index:2;background:#17171a;font-weight:500}
+#detail .v85-matrix thead th:first-child{z-index:3}
+#detail[data-v41project="arena"] .v85-matrix button{font-size:10px!important;line-height:1.15;padding:5px 3px!important;background:transparent;border-color:transparent;border-radius:5px;color:#d8d9df;width:100%}
+#detail .v85-matrix thead button{white-space:normal;display:grid;gap:3px;text-align:center}
+#detail .v85-matrix thead button small{display:block;color:#a0aeff;font-variant-numeric:tabular-nums;font-size:11px}
+#detail[data-v41project="arena"] .v85-matrix button[aria-pressed=true]{background:#283aab40!important;color:#f4f5ff!important;border-color:#7184f575!important}
+#detail .v85-matrix-cell{display:grid;grid-template-columns:1fr 13px;align-items:center;gap:3px;min-height:34px}
+#detail .v85-matrix-cell>span{display:flex;flex-wrap:wrap;gap:2.5px;align-items:center;justify-content:center}
+#detail .v85-matrix-cell i{display:block;background:var(--issue);width:5px;height:5px;border-radius:50%}
+#detail .v85-matrix-cell small{font-size:10px;opacity:.8}
+#detail .v85-matrix-cell em{font-style:normal;color:#74747d}
+#detail .v85-matrix-detail{display:grid;grid-template-columns:1fr auto;gap:5px;font-size:11px;color:#bfc0ca}
+#detail .v85-matrix-detail strong{color:#a0aeff;font-size:13px}
+#detail .v85-matrix-detail>div{grid-column:1/-1;display:flex;gap:12px;flex-wrap:wrap}
+#detail .v85-matrix-detail b{color:#fff}
+/* TCS specimen labels and foreground colours: beat inherited case-study white heading rule. */
+#detail[data-v41project="crisis"] .tc84-panel .tc84-spec-grid .tc84-spec>h4,
+#detail[data-v41project="crisis"] .tc84-panel .tc84-spec-grid .tc84-overlay-copy h4{color:#5a5d69!important}
+#detail[data-v41project="crisis"] .tc84-panel .tc84-ui :is(.tc84-taskbody strong,.tc84-contact strong,.tc84-team strong,.tc84-subhead,.tc84-article strong,.tc84-news-title,.tc84-sheethead strong,.tc84-facilities,.tc84-selection-count,.tc84-selectrow,.tc84-choice,.tc84-property,.tc84-overlay-copy p,.tc84-props p){color:#252525!important}
+#detail[data-v41project="crisis"] .tc84-panel .tc84-ui{color-scheme:light}
+#detail[data-v41project="crisis"] .tc84-panel .tc84-ui .tc84-spec :is(input[type=checkbox],input[type=radio]){accent-color:#2d3d80;color-scheme:light}
+#detail[data-v41project="crisis"] .tc84-panel .tc84-ui .tc84-spec-grid h4{color:#5a5d69!important}
+@media(min-width:800px){
+ #detail[data-v41project="arena"] .v36desktop .ar81-panel{height:auto!important;min-height:var(--v36height)!important;max-height:var(--v36height)!important;overflow-y:auto!important;overflow-x:hidden!important;scrollbar-width:thin;align-content:start;gap:10px!important}
+ #detail[data-v41project="arena"] .v36desktop [data-ar81="values"] .ar81-figure img{max-height:clamp(110px,calc(var(--v36height) - 285px),210px)!important}
+ #detail[data-v41project="arena"] .v36desktop [data-ar81="audit"] .ar81-stat{font-size:clamp(40px,4.3vw,62px)}
+ #detail[data-v41project="arena"] .v36desktop [data-ar81="matrix"]{width:clamp(610px,56vw,830px)!important}
+ #detail[data-v41project="arena"] .v36desktop [data-ar81="ia"] .ar81-ia{min-height:185px}
+ #detail[data-v41project="arena"] .v36desktop [data-ar81="ia"] .ar81-figure img{max-height:160px!important}
+ #detail[data-v41project="arena"] .v36desktop [data-ar81="finance"]{width:clamp(365px,37vw,540px)!important}
+ #detail[data-v41project="arena"] .v36desktop [data-ar81="finance"] .ar81-divider{padding-top:8px}
+}
+@media(max-width:799px){#detail[data-v41project="arena"] [data-ar81="media"] .ar81-figure button{width:100%!important}#detail .v85-matrix-scroll{max-height:340px}}
+@media(prefers-reduced-motion:reduce){#detail .v85-desktop-progress i{transition:none}}

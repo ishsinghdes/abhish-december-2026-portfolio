@@ -1,0 +1,34 @@
+
+/* Small visual cue with a full interactive hit target, no chip or border. */
+#detail .v105-chevron{width:10px!important;height:10px!important;display:block!important;flex:none!important;border:0!important;border-right:1.8px solid currentColor!important;border-bottom:1.8px solid currentColor!important;border-radius:1px!important;background:none!important;padding:0!important;margin:0!important;box-sizing:border-box!important;transform:translateY(-2px) rotate(45deg);animation:v105-chevron-bounce 2.8s ease-in-out infinite;color:inherit!important}
+@keyframes v105-chevron-bounce{0%,42%,100%{transform:translateY(-2px) rotate(45deg)}62%,75%{transform:translateY(2px) rotate(45deg)}}
+#detail .v98-research-open .v105-chevron{color:#d8fa32!important}
+#detail[data-v41project="arena"] .v98-research-open .v105-chevron,#detail[data-v41project="arena"] .v100-audit-view{color:#aebaff!important}
+#detail[data-v41project="crisis"] .v98-research-open .v105-chevron,#detail[data-v41project="crisis"] .v102-icon-open .v105-chevron{color:#c0cafa!important}
+#detail .v100-audit-view{display:grid!important;place-items:center;width:44px!important;height:38px!important;min-width:44px!important;border:0!important;border-radius:4px!important;background:none!important;box-shadow:none!important;padding:0!important}
+#detail .v102-icon-open{flex-direction:column;gap:13px}
+#detail .v98-research-open:focus-visible,#detail .v100-audit-view:focus-visible,#detail .v102-icon-open:focus-visible{outline:1px dashed currentColor!important;outline-offset:2px}
+#detail .v100-audit-view:focus:not(:focus-visible),#detail .v98-research-open:focus:not(:focus-visible),#detail .v102-icon-open:focus:not(:focus-visible){outline:none!important}
+@media(prefers-reduced-motion:reduce){#detail .v105-chevron{animation:none!important}}
+/* Restrained selection: underline the colour's label and the typography point value. */
+#detail[data-v41project="crisis"] .tc84-swatches button{position:relative;min-width:0}
+#detail[data-v41project="crisis"] .tc84-swatches button[aria-pressed=true] i{outline:none!important}
+#detail[data-v41project="crisis"] .tc84-swatches button span{display:inline-block;max-width:100%;padding-bottom:3px;position:relative;overflow-wrap:anywhere}
+#detail[data-v41project="crisis"] .tc84-swatches button[aria-pressed=true] span::after{content:"";position:absolute;left:0;right:0;height:2px;bottom:0;background:var(--sw);border-radius:3px}
+#detail[data-v41project="crisis"] .tc84-types button[aria-pressed=true]{border-color:#ffffff1c!important;background:#1e1e1e!important}
+#detail[data-v41project="crisis"] .tc84-types button small{position:relative;padding-bottom:3px;flex:none}
+#detail[data-v41project="crisis"] .tc84-types button[aria-pressed=true] small{color:#f8f2ee!important}
+#detail[data-v41project="crisis"] .tc84-types button[aria-pressed=true] small::after{content:"";position:absolute;left:0;right:0;height:1.5px;bottom:0;background:#f5ad9b;border-radius:3px}
+#detail[data-v41project="crisis"] :is(.tc84-types,.tc84-swatches) button:focus-visible{outline:1px dashed #b9b9bf!important;outline-offset:2px}
+#detail[data-v41project="crisis"] :is(.tc84-types,.tc84-swatches) button:focus:not(:focus-visible){outline:none!important}
+/* Component category labels need intrinsic widths, not six equal squeezed cells. */
+#detail[data-v41project="crisis"] .tc84-panel .tc84-categories{flex-wrap:wrap!important;overflow:visible!important;mask-image:none!important;gap:6px!important;align-items:stretch!important;padding:2px 1px 4px!important}
+#detail[data-v41project="crisis"] .tc84-panel .tc84-categories>button{flex:1 0 auto!important;min-width:max-content!important;max-width:100%;white-space:nowrap!important;padding:7px 10px!important}
+#detail[data-v41project="crisis"] [data-tc84="library"] .tc84-spec-grid{min-width:0}
+#detail[data-v41project="crisis"] [data-tc84="library"] :is(.tc84-tabs,.tc84-chips){flex-wrap:wrap!important;overflow:visible!important}
+#detail[data-v41project="crisis"] [data-tc84="library"] :is(.tc84-tabs,.tc84-chips)>button{min-width:max-content!important;white-space:nowrap!important;flex-shrink:0!important}
+#detail[data-v41project="crisis"] [data-tc84="library"] .tc84-ui .tc84-nav button{min-width:0!important;overflow-wrap:anywhere;white-space:normal}
+/* Non-sequential research panels only need a rule, not a progress marker. */
+#detail .nx77-group>.nx75-panel+.nx75-panel::before{content:none!important;display:none!important}
+@media(min-width:800px){#detail[data-v41project="nexa"] .nx77-group>.nx75-panel+.nx75-panel{padding-left:14px!important;margin-left:14px!important}}
+@media(max-width:799px){#detail[data-v41project="nexa"] .nx77-group>.nx75-panel+.nx75-panel{padding-top:12px!important;margin-top:12px!important}#detail .nx77-research-group .v98-research-open{min-height:94px;gap:12px}}

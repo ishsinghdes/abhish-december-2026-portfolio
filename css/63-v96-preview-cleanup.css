@@ -1,0 +1,10 @@
+
+/* V96 — original product screenshots, with one clear Live Preview action. */
+#detail:is([data-v41project="money"],[data-v41project="aspatal"],[data-v41project="car"]) :is(.endLinks,.caseTop){display:none!important;pointer-events:none!important}
+#detail .v92-preview .v92-launch{padding:4px 0 4px!important;gap:18px}
+#detail .v96-shot{display:block;overflow:hidden;width:100%;max-width:490px;background:#141414;border:1px solid #ffffff18;border-radius:14px;transition:transform .26s ease;box-sizing:border-box}
+#detail .v96-shot.portrait{max-width:min(100%,210px);background:transparent;border:none;border-radius:0}
+#detail .v96-shot img{display:block!important;width:100%!important;height:auto!important;max-width:100%!important;max-height:none!important;object-fit:contain!important;margin:0!important;border-radius:0!important}
+#detail .v92-launch:hover .v96-shot{transform:translateY(-3px)}
+@media(max-width:799px){#detail .v96-shot.portrait{max-width:min(100%,190px)}#detail .v96-shot.landscape{max-width:100%}}
+@media(prefers-reduced-motion:reduce){#detail .v96-shot{transition:none!important;transform:none!important}}

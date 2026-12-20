@@ -1,0 +1,60 @@
+
+(()=>{const detail=document.querySelector('#detail');const ids=new Set(['money','aspatal','car']);const info={money:['Money.me','https://ishsinghdes.github.io/money.me/'],aspatal:['Aspataal','https://ishsinghdes.github.io/hospital-management-system/'],car:['Car Analytics','https://ishsinghdes.github.io/car-dashboard/']};
+const active=()=>detail.hidden?null:detail.dataset.v41project;
+function polish(){if(!ids.has(active()))return;for(const content of detail.querySelectorAll('.chapterContent')){const panels=[...content.querySelectorAll('.v92-panel')];if(panels.length&&panels.some(n=>n.parentElement!==content))content.replaceChildren(...panels)}}
+let req=0;const schedule=()=>{cancelAnimationFrame(req);req=requestAnimationFrame(polish)};new MutationObserver(schedule).observe(detail,{subtree:true,childList:true,attributes:true,attributeFilter:['hidden','data-v41project']});window.addEventListener('resize',schedule);schedule();
+let dlg=null,previous=null;
+const reducedMotion=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+const afterPaint=()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+function close(){
+ if(!dlg||dlg.dataset.motion==='closing')return;
+ const old=dlg;
+ if(old.dataset.motion==='ready')old.classList.add('v95-was-ready');
+ old.dataset.motion='closing';
+ const finish=()=>{
+  if(dlg!==old)return;dlg=null;try{old.close()}catch{}old.remove();
+  if(previous){const {top,left,focus,id}=previous;previous=null;if(active()===id){detail.scrollTop=top;detail.scrollLeft=left;focus?.focus?.({preventScroll:true});}}
+ };
+ if(reducedMotion())finish();else setTimeout(finish,340);
+}
+async function launch(trigger){
+ const id=active();if(!ids.has(id)||dlg)return;const [name,url]=info[id];
+ previous={top:detail.scrollTop,left:detail.scrollLeft,focus:trigger,id};
+ const modal=document.createElement('dialog');dlg=modal;modal.id='v92-live-dialog';modal.dataset.product=id;modal.dataset.motion='opening';modal.setAttribute('aria-label',name+' live preview');
+ const shell=document.createElement('div');shell.className='v93-app-shell';
+ const status=document.createElement('div');status.className='v93-app-status';status.setAttribute('role','status');status.innerHTML='<span class="v95-loading-label">Opening preview</span>';shell.append(status);
+ const controls=document.createElement('div');controls.className='v92-live-controls';
+ controls.innerHTML='<span class="v92-live-label"></span><button type="button" aria-label="Close live preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><a hidden target="_blank" rel="noopener noreferrer">Open website ↗</a>';
+ controls.querySelector('span').textContent=name;controls.querySelector('a').href=url;controls.querySelector('button').onclick=close;
+ modal.addEventListener('cancel',e=>{e.preventDefault();close()});modal.append(shell,controls);document.body.append(modal);
+ if(modal.showModal)modal.showModal();else modal.setAttribute('open','');
+ if(trigger.matches(':focus-visible'))controls.querySelector('button').focus({preventScroll:true});else controls.querySelector('button').blur();
+ try{
+  await afterPaint();
+  if(dlg!==modal||modal.dataset.motion==='closing')return;
+  modal.dataset.motion='loading';
+  const started=performance.now();
+  // Let the loading surface paint before decoding the selected product.
+  await afterPaint();
+  if(dlg!==modal||modal.dataset.motion==='closing')return;
+  const response=await fetch(document.getElementById('v93-app-'+id).dataset.src);
+  if(!response.ok)throw new Error('Preview fetch '+response.status);
+  const bytes=await response.arrayBuffer();
+  const html=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+  if(dlg!==modal||modal.dataset.motion==='closing')return;
+  const frame=document.createElement('iframe');frame.title=name+' interactive product';frame.referrerPolicy='no-referrer';frame.allow='fullscreen';
+  frame.addEventListener('load',async()=>{
+   if(!reducedMotion())await delay(Math.max(0,1000-(performance.now()-started)));
+   if(dlg!==modal||modal.dataset.motion==='closing')return;
+   modal.dataset.motion='ready';
+   // Hide the status only after its opacity transition, for assistive technology.
+   await delay(reducedMotion()?0:270);
+   if(dlg===modal&&modal.dataset.motion==='ready')status.hidden=true;
+  },{once:true});
+  frame.srcdoc=html;shell.prepend(frame);
+ }catch(err){if(dlg===modal&&modal.dataset.motion!=='closing'){modal.dataset.motion='error';status.textContent='The local preview could not open. Use Open website to view the product.';controls.querySelector('a').hidden=false;}console.warn('Product preview:',err);}
+}
+document.addEventListener('click',e=>{if(!ids.has(active())||!e.target.closest('#detail'))return;const trigger=e.target.closest('.v92-launch,.caseDock [data-part="2"]');if(!trigger)return;e.preventDefault();e.stopImmediatePropagation();launch(trigger)},true);
+window.addEventListener('popstate',close);document.addEventListener('keydown',e=>{if(dlg&&e.key==='Escape'){e.stopImmediatePropagation();close()}},true);
+})();

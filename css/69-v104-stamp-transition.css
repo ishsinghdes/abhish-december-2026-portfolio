@@ -1,0 +1,5 @@
+
+#brand .homeDot{position:relative}
+#brand .homeDot::before{content:"";position:absolute;inset:0;pointer-events:none;border-radius:50%;background:radial-gradient(circle at 28% 20%,#fffef8 8%,#e2edff 55%,#92b1e1 100%);opacity:0;transition:opacity .38s ease-in-out}
+body.v104-reverse-entry #brand .homeDot::before{opacity:1;transition:none}
+@media(prefers-reduced-motion:reduce){#brand .homeDot::before{transition:none}}

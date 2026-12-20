@@ -1,0 +1,5 @@
+@media(max-width:799px){
+#detail[data-v41project="telecom"] .casePage section[data-chapter]:has(.v88-slide) .chapterContent{display:block!important;width:100%!important;min-width:0!important;max-width:100%!important;height:auto!important;overflow:visible!important;padding:0!important;margin:0!important}
+#detail[data-v41project="telecom"] .casePage .chapterContent:has(.v88-slide) .v88-slide{display:block!important;width:100%!important;max-width:100%!important;min-width:0!important;margin:0 auto!important;padding:0!important;border:0!important}
+#detail[data-v41project="telecom"] .chapterContent .v88-slide[data-slide="1"],#detail[data-v41project="telecom"] .chapterContent .v88-slide[data-slide="1"] iframe{background:transparent!important;border-radius:0!important}
+}
