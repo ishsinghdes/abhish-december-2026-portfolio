@@ -1,7 +1,20 @@
 
-(()=>{const detail=document.querySelector('#detail');const ids=new Set(['money','aspatal','car']);const info={money:['Money.me','https://ishsinghdes.github.io/money.me/'],aspatal:['Aspataal','https://ishsinghdes.github.io/hospital-management-system/'],car:['Car Analytics','https://ishsinghdes.github.io/car-dashboard/']};
+(()=>{const detail=document.querySelector('#detail');const ids=new Set(['money','aspatal','car']);const info={money:['Money.me','https://ishsinghdes.github.io/money.me/'],aspatal:['Aspatal','https://ishsinghdes.github.io/hospital-management-system/'],car:['Car Analytics','https://ishsinghdes.github.io/car-dashboard/']};
 const active=()=>detail.hidden?null:detail.dataset.v41project;
-function polish(){if(!ids.has(active()))return;for(const content of detail.querySelectorAll('.chapterContent')){const panels=[...content.querySelectorAll('.v92-panel')];if(panels.length&&panels.some(n=>n.parentElement!==content))content.replaceChildren(...panels)}}
+function polish(){if(!ids.has(active()))return;for(const content of detail.querySelectorAll('.chapterContent')){const panels=[...content.querySelectorAll('.v92-panel')];if(panels.length&&panels.some(n=>n.parentElement!==content))content.replaceChildren(...panels)}
+ for(const group of detail.querySelectorAll('.v92-features')){
+  for(const row of group.querySelectorAll(':scope > div')){
+   const title=row.querySelector('h4');
+   if(!title)continue;
+   const item=document.createElement('details'),summary=document.createElement('summary');
+   item.open=row===group.firstElementChild;
+   summary.textContent=title.textContent;
+   summary.style.cssText='cursor:pointer;min-height:44px;line-height:24px;padding:10px 0;box-sizing:border-box;color:var(--v92-accent);font-size:15px;font-weight:500;border-top:1px solid #ffffff20';
+   title.remove();item.append(summary,...row.childNodes);row.replaceWith(item);
+   if(item.lastElementChild!==summary)item.lastElementChild.style.paddingBottom='14px';
+  }
+ }
+}
 let req=0;const schedule=()=>{cancelAnimationFrame(req);req=requestAnimationFrame(polish)};new MutationObserver(schedule).observe(detail,{subtree:true,childList:true,attributes:true,attributeFilter:['hidden','data-v41project']});window.addEventListener('resize',schedule);schedule();
 let dlg=null,previous=null;
 const reducedMotion=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -43,7 +56,7 @@ async function launch(trigger){
  const controls=document.createElement('div');controls.className='v92-live-controls';
  controls.innerHTML='<span class="v92-live-label"></span><button type="button" aria-label="Close live preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><a hidden target="_blank" rel="noopener noreferrer">Open website ↗</a>';
  controls.querySelector('span').textContent=name;controls.querySelector('a').href=url;controls.querySelector('button').onclick=close;
- modal.addEventListener('cancel',e=>{e.preventDefault();close()});modal.append(shell,controls);document.body.append(modal);
+ modal.addEventListener('cancel',e=>e.preventDefault());modal.append(shell,controls);document.body.append(modal);
  if(modal.showModal)modal.showModal();else modal.setAttribute('open','');
  if(trigger.matches(':focus-visible'))controls.querySelector('button').focus({preventScroll:true});else controls.querySelector('button').blur();
  try{
@@ -72,5 +85,4 @@ async function launch(trigger){
  }catch(err){if(dlg===modal&&modal.dataset.motion!=='closing'){modal.dataset.motion='error';status.textContent='The local preview could not open. Use Open website to view the product.';controls.querySelector('a').hidden=false;}console.warn('Product preview:',err);}
 }
 document.addEventListener('click',e=>{if(!ids.has(active())||!e.target.closest('#detail'))return;const trigger=e.target.closest('.v92-launch,.caseDock [data-part="2"]');if(!trigger)return;e.preventDefault();e.stopImmediatePropagation();launch(trigger)},true);
-window.addEventListener('popstate',close);document.addEventListener('keydown',e=>{if(dlg&&e.key==='Escape'){e.stopImmediatePropagation();close()}},true);
 })();
