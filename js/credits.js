@@ -1,7 +1,7 @@
 const projectCredits={
- nexa:['UX Designer II','2025','frog · Capgemini Invent','B2C · Automotive','Responsive web','11 members','#1000ed','#dbff2e'],
- arena:['UX Designer II','2025','frog · Capgemini Invent','B2C · B2B','Responsive web','15 members','#ad1c00','#fff37e'],
- crisis:['UX Designer','2024','TCS Design Studio','B2B · Enterprise SaaS','Android','7 members','#8b1628','#ffcf9c'],
+ nexa:['Interaction Designer II','2025','frog · Capgemini Invent','B2C · Automotive','Responsive web','11 members','#1000ed','#dbff2e'],
+ arena:['Interaction Designer II','2025','frog · Capgemini Invent','B2C · B2B','Responsive web','15 members','#ad1c00','#fff37e'],
+ crisis:['UI/UX Designer','2024','TCS Design Studio','B2B · Enterprise SaaS','Android','7 members','#8b1628','#ffcf9c'],
  mr:['UX Research Intern','2020–21','Siemens','Immersive research','MR / VR','—','#422885','#f1ff94'],
  sio:['UI/UX Designer','2021','IIT Delhi','B2C · Concept','Mobile','2 members','#005876','#c4faff'],
  telecom:['Product Designer','2026','Independent','B2C · Telecom','Mobile','Solo','#850e38','#ffcfaa'],

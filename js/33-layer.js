@@ -40,7 +40,7 @@
   const d=page.querySelector('[data-chapter="outcome"]'),dest=d?.querySelector(isDesk()?'.v36row':'.chapterContent');if(!dest||dest.querySelector('.ar82-impact'))return;
   // Keep the original outcome claims; consolidate them into four equal-grid items.
   const box=document.createElement('article');box.className='ar82-impact'+(isDesk()?' v36panel':'');
-  box.innerHTML='<h3>Reported ARENA results</h3><div class="ar82-impact-grid"><div><strong>10–15M</strong><small>Monthly visitors to ARENA</small></div><div><strong>~2.7%</strong><small>Traffic increase after launch</small></div><div><h4>Deliverable</h4><p>The redesign brought model details and the configurator together across mobile, tablet and desktop.</p></div><div><h4>Dealership visibility</h4><p>Soon after launch, dealerships began receiving calls about the new site and the car configurator.</p></div></div>';
+  box.innerHTML='<h3>Reported ARENA results</h3><div class="ar82-impact-grid"><div><strong>1–1.2M</strong><small>Monthly visitors to ARENA</small></div><div><strong>~2.7%</strong><small>Traffic increase after launch</small></div><div><h4>Deliverable</h4><p>The redesign brought model details and the configurator together across mobile, tablet and desktop.</p></div><div><h4>Dealership visibility</h4><p>Soon after launch, dealerships began receiving calls about the new site and the car configurator.</p></div></div>';
   dest.replaceChildren(box);
  }
  const initialized=new WeakSet();
