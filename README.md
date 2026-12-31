@@ -1,21 +1,27 @@
-# Ish Singh — Selected Works
+# Ish Singh, product designer
 
-V105 static portfolio. No build step or dependencies.
+My portfolio, at [ishsingh.co](https://ishsingh.co/). Plain HTML, CSS and JavaScript, with no build step and nothing to install.
 
-## Local preview
+## Look at it locally
 
-Run `python3 -m http.server 8000` in this directory and open http://localhost:8000/.
+```sh
+python3 -m http.server 8000
+```
 
-## Deployment
+Then open http://localhost:8000. Opening `index.html` with a double-click won't work, because the projects load as separate pages.
 
-GitHub Pages / Vercel: serve this repository root. All site asset references are relative. The production branch remains main until the V105 preview is approved.
+## Folders
 
-- index.html: HTML with original ordered CSS and JavaScript references
-- css/: ordered styles
-- js/: ordered classic scripts
-- assets/: original and V105 media, including lazy-loaded compressed interactive product snapshots
-- assets-manifest.json: asset sizes and SHA-256 hashes
+| Path | What it is |
+| --- | --- |
+| `index.html` | The stamp, My Works, Gallery and Me |
+| `work/` | One page for each project |
+| `demo/` | Working prototypes, loaded only when opened |
+| `css/`, `js/` | `site` is for the home page, `engine` is shared by all projects, the rest belong to one project |
+| `assets/` | Pictures, clips, fonts and the CV |
 
-Do not reorder CSS or scripts: later layers intentionally override earlier layers. Live product previews load on demand over HTTP(S). The telecom deck retains its original embedded media for nested preview compatibility. Demo financial and hospital records are simulated.
+## Hosting
 
-The original V74 version remains in Git history on main. Review preview deployment before merging. Previously documented research and outcome metrics should be confirmed before public release.
+Any static host, serving this folder as it is. All paths are relative. A link to a project looks like `/#project/nexa`.
+
+Pictures and text © Ish Singh. Client names, logos and product images belong to their owners.
