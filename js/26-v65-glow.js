@@ -1,1 +1,0 @@
-(()=>{const card=document.querySelector('#meDashboard .meNative');if(!card)return;const glow=document.createElement('span');glow.className='v65glow';glow.setAttribute('aria-hidden','true');card.prepend(glow);})();
