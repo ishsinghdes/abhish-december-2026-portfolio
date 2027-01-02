@@ -2591,7 +2591,7 @@ document.addEventListener('click', (e) => {
   };
   root.querySelector('.ring').onclick = callMe;
 
-  /* the star: five cursors make it, each holding one point. Under the mouse, or after a tap, it spins away and a sentence spins in (open.css, .made.spun).
+  /* the star: five cursors make it, each holding one point. Under the mouse, or under a thumb, it spins away and a sentence spins in (open.css, .made.spun).
      Everything is drawn in a 400 by 320 space. */
   const made = root.querySelector('.made'),
     svg = made.querySelector('svg');
@@ -2709,8 +2709,25 @@ document.addEventListener('click', (e) => {
   made.addEventListener('pointerleave', (e) => {
     if (e.pointerType === 'mouse') tell(false);
   });
+  /* a thumb: it turns while you hold it, and goes back when you let go. A quick tap still shows the words long enough to read */
+  let held = 0,
+    wait;
+  made.addEventListener('pointerdown', (e) => {
+    if (e.pointerType === 'mouse') return;
+    clearTimeout(wait);
+    held = performance.now();
+    tell(true);
+  });
+  const letGo = (e) => {
+    if (e.pointerType === 'mouse' || !held) return;
+    wait = setTimeout(() => tell(false), e.type === 'pointercancel' ? 0 : Math.max(0, 2200 - (performance.now() - held)));
+    held = 0;
+  };
+  made.addEventListener('pointerup', letGo);
+  made.addEventListener('pointercancel', letGo);
+  made.addEventListener('contextmenu', (e) => e.preventDefault());
   made.addEventListener('click', (e) => {
-    if (e.pointerType !== 'mouse' || !e.detail) tell(!made.classList.contains('spun'));
+    if (!e.detail) tell(!made.classList.contains('spun')); // the keyboard
   });
   new IntersectionObserver(([e]) => root.querySelector('.lap').classList.toggle('on', e.isIntersecting)).observe(
     root.querySelector('.lap'),

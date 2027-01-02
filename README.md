@@ -24,4 +24,4 @@ Then open http://localhost:8000. Opening `index.html` with a double-click won't 
 
 Any static host, serving this folder as it is. All paths are relative. A link to a project looks like `/#project/nexa`.
 
-Pictures and text © Ish Singh. Client names, logos and product images belong to their owners.
+Pictures and text © Ish Singh. Map of India based on [@svg-maps/india](https://www.npmjs.com/package/@svg-maps/india) (CC BY 4.0), simplified. Client names, logos and product images belong to their owners.
