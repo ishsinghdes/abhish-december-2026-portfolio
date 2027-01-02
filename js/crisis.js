@@ -54,7 +54,7 @@
   /* the book: a page turns towards the middle, and slides off sideways on a phone. The first three pages are then drawn by pen. */
   {
     const book = $('.book'),
-      L = $$('.leaf', book),
+      L = $$('.bookpage', book),
       B = $$('.marks button', book),
       law = $('.law', book),
       ai = $('.ai', book),
@@ -210,6 +210,29 @@
       box.classList.add('used');
       f(+r.value);
     };
+  }
+
+  /* severity colours on a phone: tap a level, or slide a thumb down the list, and it opens */
+  {
+    const ramp = $('.ramp'),
+      rows = $$('p', ramp),
+      open = (i) =>
+        rows.forEach((p, n) => {
+          p.classList.toggle('on', n === i);
+          p.setAttribute('aria-expanded', n === i);
+        });
+    rows.forEach((p, i) => {
+      p.tabIndex = 0;
+      p.setAttribute('role', 'button');
+      p.onfocus = () => open(i);
+    });
+    const at = (e) => {
+      const i = rows.indexOf(document.elementFromPoint(e.clientX, e.clientY)?.closest('.ramp p'));
+      if (i >= 0) open(i);
+    };
+    ramp.addEventListener('pointerdown', at);
+    ramp.addEventListener('pointermove', (e) => e.pointerType !== 'mouse' && at(e));
+    open(0);
   }
 
   /* the library, and the states for when something fails */

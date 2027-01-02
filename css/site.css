@@ -3570,7 +3570,10 @@ body.project-open {
   cursor: pointer;
   color: inherit;
   -webkit-tap-highlight-color: transparent;
-  touch-action: manipulation;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
 }
 .made:focus-visible {
   outline: 2px solid #fff;
